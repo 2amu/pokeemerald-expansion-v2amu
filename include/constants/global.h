@@ -77,7 +77,7 @@ enum Language
     #define IS_FRLG 0
     #endif
 #endif
-#define GAME_LANGUAGE (LANGUAGE_ENGLISH)
+#define GAME_LANGUAGE (LANGUAGE_SPANISH)
 
 // party sizes
 #define PARTY_SIZE 6
@@ -209,7 +209,7 @@ enum ContestCategories
 #define WONDER_NEWS_TEXT_LENGTH 40
 #define WONDER_CARD_BODY_TEXT_LINES 4
 #define WONDER_NEWS_BODY_TEXT_LINES 10
-#define TYPE_NAME_LENGTH 8
+#define TYPE_NAME_LENGTH 10
 #define ABILITY_NAME_LENGTH 16
 #define TRAINER_NAME_LENGTH 10
 #define CODE_NAME_LENGTH 11

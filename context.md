@@ -1,6 +1,6 @@
 # Contexto del proyecto: poke2amu (nombre provisional)
 
-> Última actualización: 2026-12-10 (investigado el juego en español: viable; falta decidir cómo).
+> Última actualización: 2026-12-10 (textos en español trasladados en `feat/spanish-text`, pendiente de probar).
 > Una sola línea: el historial de cambios no va aquí, va en `tasks.md` y en las decisiones.
 
 **Marcas que se usan en este fichero:**
@@ -38,11 +38,10 @@
 <Un subapartado por tema (Pokémon propios, personajes, cambios de mecánicas, textos…). Cuando un tema crezca, su detalle va a `docs-poke2amu/` y aquí queda el resumen y el enlace.>
 
 ### Idioma del juego
-- **Investigado 2026-12-10: es viable.** El charmap ya tiene á é í ó ú ü ñ ¿ ¡ (glifos comprobados en `latin_normal.png`; el resto de fuentes se verá en el juego). El texto del repo ronda 1,3 M de caracteres, así que traducir a mano desde cero no compensa.
-- [Pokeemerald Base Hispana](https://github.com/ivaantxo/Pokeemerald-Base-Hispana) (PBH) tiene los textos en español sobre expansion **1.15.0** y los mismos límites de longitud de nombres. Con la 1.18.0 comparte la clave del 99 % de los bloques de diálogo (`data/`) y del 96 % de los textos de `src/` (estimación por claves, sin probar a compilar).
-- Descartado como atajo: [PR #10946](https://github.com/rh-hideout/pokeemerald-expansion/pull/10946) de expansion (`make LANG=es`): cerrada sin mergear, base 1.17.2 y con la columna de español vacía.
-- **[propuesta]** Seguir en la 1.18.0 y trasladar los textos de PBH con un script, sustituyendo el inglés; traducir lo que quede suelto. Acreditar PBH. Primera prueba: solo Villa Raíz (Littleroot).
-- **[abierto]** Si se adopta la propuesta (depende de Samu).
+- **Acordado 2026-12-10:** juego en español sobre expansion 1.18.0, trasladando los textos de [Pokeemerald Base Hispana](https://github.com/ivaantxo/Pokeemerald-Base-Hispana) (créditos en `docs-poke2amu/credits.md`).
+- **Hecho en `feat/spanish-text`, sin validar:** unas 18.750 cadenas trasladadas; la ROM compila. Cambios que no son texto: `GAME_LANGUAGE` a español, `TYPE_NAME_LENGTH` de 8 a 10 y el calificativo detrás del nombre en combate ("Poochyena salvaje", `src/battle_message.c`).
+- **Pendiente:** unas 500 frases siguen en inglés (Match Call, funciones nuevas de expansion y textos sueltos; los mensajes de combate ya están); textos dibujados en imágenes; revisar en pantalla que nada se salga de su cuadro.
+- Los tests de expansion que comparan textos en inglés dejarán de pasar (`make check`, no probado).
 
 ### Gráficos
 - **[abierto]** De dónde salen los sprites de Pokémon y personajes (dibujo propio, recursos de la comunidad con créditos o mezcla). Depende de que Samu lo investigue.
