@@ -16,7 +16,10 @@
 - [x] Elegir emulador y probar que la ROM arranca → mGBA (ver `context.md`, "Decisiones técnicas"); **validado por Samu (2026-12-10)**.
 - [ ] Investigar de dónde sacar gráficos (dibujo propio / recursos de la comunidad).
 - [x] Investigar la viabilidad de tener el juego en español (fuente, charmap, volumen de texto) → viable; opciones en `context.md` ("Idioma del juego").
-- [ ] Decidir cómo traducir (depende de Samu).
+- [x] Decidir cómo traducir → trasladar los textos de la Base Hispana a la 1.18.0.
+- [x] Trasladar los textos al español → rama `feat/spanish-text`; la ROM compila.
+- [ ] Probar la ROM en español en mGBA (Samu).
+- [ ] Traducir las frases que siguen en inglés (depende de la prueba).
 - [ ] Decidir el primer hito (depende de lo anterior).
 - [ ] Decidir el nombre del hack.
 

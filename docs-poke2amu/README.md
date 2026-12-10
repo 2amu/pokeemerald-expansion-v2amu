@@ -7,4 +7,4 @@ Documentación propia del hack. `docs/` es de pokeemerald-expansion y no se toca
 - `credits.md` (cuando haga falta): origen y créditos de recursos de terceros.
 
 ## Índice
-- Nada todavía.
+- [Créditos](credits.md)
