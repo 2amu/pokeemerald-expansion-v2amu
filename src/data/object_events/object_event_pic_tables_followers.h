@@ -6693,4 +6693,9 @@ static const struct SpriteFrameImage sPicTable_Pecharunt[] = {
 };
 #endif //P_FAMILY_PECHARUNT
 
+// poke2amu
+static const struct SpriteFrameImage sPicTable_Pirolamar[] = {
+    overworld_ascending_frames(gObjectEventPic_Pirolamar, 4, 4),
+};
+
 #endif //OW_POKEMON_OBJECT_EVENTS

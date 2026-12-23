@@ -27686,6 +27686,21 @@ const u32 gObjectEventPic_Substitute[] = INCGFX_COMP("graphics/pokemon/question_
 #endif //OW_POKEMON_OBJECT_EVENTS
 #endif //P_FAMILY_PECHARUNT
 
+    // poke2amu
+    const u32 gMonFrontPic_Pirolamar[] = INCGFX_U32("graphics/pokemon/pirolamar/anim_front.png", ".4bpp.smol");
+    const u16 gMonPalette_Pirolamar[] = INCGFX_U16("graphics/pokemon/pirolamar/normal.pal", ".gbapal");
+    const u32 gMonBackPic_Pirolamar[] = INCGFX_U32("graphics/pokemon/pirolamar/back.png", ".4bpp.smol");
+    const u16 gMonShinyPalette_Pirolamar[] = INCGFX_U16("graphics/pokemon/pirolamar/shiny.pal", ".gbapal");
+    const u8 gMonIcon_Pirolamar[] = INCGFX_U8("graphics/pokemon/pirolamar/icon.png", ".4bpp.rlfast");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Pirolamar[] = INCGFX_U8("graphics/pokemon/pirolamar/footprint.png", ".1bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Pirolamar[] = INCGFX_COMP("graphics/pokemon/pirolamar/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+    const u16 gOverworldPalette_Pirolamar[] = INCGFX_U16("graphics/pokemon/pirolamar/overworld_normal.pal", ".gbapal");
+    const u16 gShinyOverworldPalette_Pirolamar[] = INCGFX_U16("graphics/pokemon/pirolamar/overworld_shiny.pal", ".gbapal");
+#endif
+#endif //P_FOOTPRINTS
+
     const u32 gMonFrontPic_Egg[] = INCGFX_U32("graphics/pokemon/egg/anim_front.png", ".4bpp.smol");
     const u16 gMonPalette_Egg[] = INCGFX_U16("graphics/pokemon/egg/normal.pal", ".gbapal");
     const u8 gMonIcon_Egg[] = INCGFX_U8("graphics/pokemon/egg/icon.png", ".4bpp.rlfast");
