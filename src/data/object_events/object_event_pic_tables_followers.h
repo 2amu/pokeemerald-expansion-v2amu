@@ -6697,5 +6697,14 @@ static const struct SpriteFrameImage sPicTable_Pecharunt[] = {
 static const struct SpriteFrameImage sPicTable_Pirolamar[] = {
     overworld_ascending_frames(gObjectEventPic_Pirolamar, 4, 4),
 };
+static const struct SpriteFrameImage sPicTable_Bowie[] = {
+    overworld_ascending_frames(gObjectEventPic_Bowie, 4, 4),
+};
+static const struct SpriteFrameImage sPicTable_Pancho[] = {
+    overworld_ascending_frames(gObjectEventPic_Pancho, 4, 4),
+};
+static const struct SpriteFrameImage sPicTable_Chiwawu[] = {
+    overworld_ascending_frames(gObjectEventPic_Chiwawu, 4, 4),
+};
 
 #endif //OW_POKEMON_OBJECT_EVENTS

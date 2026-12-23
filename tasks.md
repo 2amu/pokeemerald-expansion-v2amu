@@ -18,10 +18,56 @@
 - [x] Investigar la viabilidad de tener el juego en español (fuente, charmap, volumen de texto) → viable; opciones en `context.md` ("Idioma del juego").
 - [x] Decidir cómo traducir → trasladar los textos de la Base Hispana a la 1.18.0.
 - [x] Trasladar los textos al español → rama `feat/spanish-text`; la ROM compila.
-- [ ] Probar la ROM en español en mGBA (Samu).
-- [ ] Traducir las frases que siguen en inglés (depende de la prueba).
+- [x] Probar la ROM en español en mGBA (Samu) → fallo de mensajes de combate corregido; PR #1 en `poke2amu`.
+- [ ] Traducir las frases que siguen en inglés (combate ya hecho; quedan unas 500).
 - [ ] Decidir el primer hito (depende de lo anterior).
 - [ ] Decidir el nombre del hack.
 
+## Sesión 2026-12-10: primer Pokémon propio (Pirolamar)
+- [x] Acordar el flujo → `docs-poke2amu/flujo-fakemon.md`.
+- [x] Sprites → `docs-poke2amu/fakemon/pirolamar/`; **validados por Samu (2026-12-10)**.
+- [x] Datos e integración en el juego → Ruta 101; la ROM compila.
+- [x] Probar en mGBA → **validado por Samu (2026-12-10)**; el icono no cambia en shiny porque el motor no tiene iconos shiny.
+
+## Sesión 2026-12-11: Bowie
+- [x] Sprite frontal → aceptado por Samu de momento; copia en `docs-poke2amu/fakemon/bowie/front_aprobado.openpixel`.
+- [x] Resto de sprites e integración en la Ruta 101 → datos provisionales; la ROM compila.
+- [x] Espalda rehecha con la referencia de Samu y shiny rosado → en la ROM; la animación del frontal queda aprobada.
+- [x] Espalda y shiny rosado → aceptados por Samu de momento.
+- [x] Datos de Bowie → aprobados por Samu los propuestos.
+- [ ] Probar Bowie en mGBA (Samu).
+
+## Sesión 2026-12-11: ajustes y pendientes
+- [x] Pirolamar: stats a 450, MT y MO, Lanzarrocas por nivel.
+- [x] Pirolamar: fuera de la Ruta 101; Cueva Granito (15 %) y Senda Ígnea (20 %).
+- [x] Pirolamar: Carbón en el 5 % de los salvajes.
+- [x] Buscar cómo crear gritos propios → grabar un sonido y convertirlo (WAV mono de 8 bits); sin app aparte.
+- [x] Pokémon seguidor activado y sprite de Pirolamar creado.
+- [x] Seguidor de Pirolamar → aprobado por Samu, con más fuego en los laterales.
+- [x] Probar el seguidor de Pirolamar en mGBA → **validado por Samu (2026-12-23)**.
+- [x] Sprite de seguidor de Bowie creado.
+- [x] Seguidor de Bowie → aprobado por Samu ("perfecto"); falta verlo en mGBA (Samu).
+- [ ] Configuración de Bowie (captura, objetos, MT, zonas...) → Samu la deja para más adelante (2026-12-12).
+
+## Sesión 2026-12-12: Pancho (fase 2 de Bowie)
+- [x] Frontal a partir del concepto de Samu, al 80 % para que no se vea más grande que Herdier → elegidos tamaño, pelaje y ojos (la versión limpiada en OpenPixel).
+- [x] Segundo fotograma y espalda (la espalda sale del concepto de espalda de Samu).
+- [x] Shiny y seguidor → seguidor aprobado de momento; si cambia el de Bowie, rehacer el de Pancho.
+- [x] Icono (retocado por Samu en OpenPixel; usa la paleta de iconos 5, orejas algo más oscuras que Bowie; pendiente decidir si se cambia ese color en la paleta 5).
+- [x] Pancho integrado en el juego con datos provisionales (Normal, evoluciona de Bowie al nivel 16, habilidad Intimidación, 305 de total de estadísticas). Compila; falta probarlo en mGBA.
+- [ ] Huella propia de Pancho (de momento usa la de Bowie).
+- [ ] Gritos de Bowie, Pancho y Chiwawú, hechos con el ladrido que pasó Samu (`docs-poke2amu/fakemon/gritos/`); en la ROM, pendientes de que Samu los escuche.
+- [ ] Datos definitivos de Pancho (habilidades, ataques). Estadísticas: 390 (60/85/55/45/60/85, PS/At/Def/At.esp/Def.esp/Vel), decidido por Samu (2026-12-23); evoluciona a Chiwawú al 37; Bowie evoluciona a Pancho al 18 (Samu, 2026-12-23).
+- [x] MT y MO de Bowie y Pancho (y Rugido, Ladrón, Demolición y Cola Férrea para Chiwawú) → `poke2amu_learnsets.h`; listas aprobadas por Samu (2026-12-23).
+- [x] Ataques de lucha → Doble patada (Bowie al 15, Pancho de inicio) y Demolición (Pancho al 28); pedido por Samu (2026-12-23).
+- [ ] Probar Pancho en mGBA (Samu).
+- [x] Shiny a 1 de cada 2700 (`SHINY_ODDS` 24).
+
+## Sesión 2026-12-13: Chiwawú (fase 3 de Bowie)
+- [x] Frontal de Chiwawú (tipo agua, con la tabla de surf) → retocado por Samu en OpenPixel y dado por listo de momento (2026-12-23).
+- [x] Espalda de Chiwawú → retocada por Samu en OpenPixel y aprobada de momento (2026-12-23).
+- [x] Segundo fotograma, shiny, icono, huella y seguidor de Chiwawú → `docs-poke2amu/fakemon/chiwawu/sprites/`; seguidor aprobado y shiny granate (Samu, 2026-12-23); icono azul.
+- [x] Datos e integración de Chiwawú → Agua; 80/115/70/100/80/105 (PS/At/Def/At.esp/Def.esp/Vel = 550), decididas por Samu; evoluciona de Pancho al 32; Hidroariete al evolucionar y Surf solo por MO; Torrente / Nado Rápido. Compila.
+- [ ] Probar Chiwawú en mGBA (Samu).
+
 ## Aparcado
-> Nada por ahora.

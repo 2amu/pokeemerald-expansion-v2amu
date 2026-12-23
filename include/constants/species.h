@@ -1693,6 +1693,9 @@ enum __attribute__((packed)) Species
     SPECIES_CUSTOM_START = SPECIES_GLIMMORA_MEGA,
     // Add any custom species between here and SPECIES_CUSTOM_END
     SPECIES_PIROLAMAR,
+    SPECIES_BOWIE,
+    SPECIES_PANCHO,
+    SPECIES_CHIWAWU,
     SPECIES_CUSTOM_END,
 
     SPECIES_EGG = SPECIES_CUSTOM_END,

@@ -2555,6 +2555,9 @@ enum PokemonCry
 #if P_FAMILY_PECHARUNT
     CRY_PECHARUNT,
 #endif //P_FAMILY_PECHARUNT
+    CRY_BOWIE,
+    CRY_PANCHO,
+    CRY_CHIWAWU,
     CRY_COUNT,
 };
 

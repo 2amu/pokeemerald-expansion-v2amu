@@ -1,0 +1,48 @@
+{
+  "cels" : [
+    {
+      "data" : "7ZjhbusgDEYxWdNEScr7v+21DU0Af0Bup2l\/Zk1NlWPwgQBt51wexOE6MeK\/G0QbR9twzGO4TziZcP\/FOWNL0RAYcKJXCmzY5ye8olAccc5YzsD1+\/wcXWOEXU4FtXkj7lTvOI7Xi1+g4IBno4Mj7HI6jm2xcRYacc0Rs+h3vOAD7vKIEwcJfU6HTA4R\/9H5Rl5ucu1fkPTPV1j\/J7luyGki7\/35xtN9zv3zLZL+5Yrq\/yzXnBBolzVNgVx8d5tzl1uI\/YcN17\/BNT7imqPzKn4T+\/mJmvyLrxUmQbSu8epMkMD1OFZJgZyf6KR\/\/hPuBn7KV71P9CXLxwzg8nMgKKy69441YK5Lk6OhN+IjPyfH0MG313VCOPeDExje42vwldenhO4vZ3lIh3iDj\/xUcGXAAg3\/0w8X4NvcbCIskPmhhy98X3aOBh\/4xQPoa5q0RnX6pJTTz+MZlBWgqwDxyy80BxD3LxyA9Ssy1C3ZEeEpvPywoPYQF2hjAMnPEZoecZAgB7jxKyuQf8dEcY1ag9wPnV5+eUrd5+Ih7\/u5XNFy4MeJFY9HmKxSw13lhx5wbO+JMM+n0EP\/tyLgxk\/u5P7zkzGrMd8X+eJWclf6eeh\/BuSlX0df29fP3viVz4jeG09WB28xZ59x5Wcq7Nu2y8rSq+VFe3i+9jjwkwnNEqRsbOxSayq\/ABV+poLOyraHwHhbdmCY+zkQ6dNBV7eztPIj48\/1Q5jndBPyzM\/VQfFoDPHqbPT9Rr9vKj8yi1Dq+sfjERMw7\/nRg\/vWmOcH4n2\/83STgB8ulV\/9HMlz+R7v+1FsKkt05rcgoe8XDydt7+GnY+kXBUsu25ITMB\/5kWCvq04SLB\/4JR4LY\/\/Cz\/6rhvTMbPGhXzYzHf+m39C\/9oMhCY3TYeSXhpcG+IG\/v9rDDZBY19+hgzuCkd\/VEPYx8hu1t2mNhNZvn1H\/WUPUx3fb32HduNl\/M77b\/i\/+4hfiHw==",
+      "encoding" : "zlib-base64",
+      "frame" : 0,
+      "layer" : 0
+    }
+  ],
+  "format" : "openpixel",
+  "frames" : [
+    {
+      "duration" : 100
+    }
+  ],
+  "layers" : [
+    {
+      "locked" : false,
+      "name" : "Layer 1",
+      "visible" : true
+    }
+  ],
+  "name" : "chiwawu_overworld",
+  "palette" : [
+    "transparent",
+    "#281010",
+    "#f8f0e0",
+    "#f8d0b8",
+    "#e0a890",
+    "#f8a088",
+    "#d07060",
+    "#7a3a28",
+    "#f8f8f8",
+    "#283878",
+    "#182050",
+    "#2878d0",
+    "#88c8f0",
+    "#f8c820",
+    "#c89818",
+    "#3860b0"
+  ],
+  "size" : [
+    192,
+    32,
+    1
+  ],
+  "version" : 1
+}

@@ -8738,6 +8738,24 @@ Cry_Pecharunt::
 	.incbin "sound/direct_sound_samples/cries/pecharunt.bin"
 .endif
 .endif @ P_FAMILY_PECHARUNT
+
+	.align 2
+Cry_Bowie::
+.if TESTING == FALSE
+	.incbin "sound/direct_sound_samples/cries/bowie.bin"
+.endif
+
+	.align 2
+Cry_Pancho::
+.if TESTING == FALSE
+	.incbin "sound/direct_sound_samples/cries/pancho.bin"
+.endif
+
+	.align 2
+Cry_Chiwawu::
+.if TESTING == FALSE
+	.incbin "sound/direct_sound_samples/cries/chiwawu.bin"
+.endif
 .endif @ P_CRIES_ENABLED
 
 .if TESTING == TRUE
