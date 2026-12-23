@@ -2,6 +2,7 @@
 #include "constants/teaching_types.h"
 #include "species_info/shared_dex_text.h"
 #include "species_info/shared_front_pic_anims.h"
+#include "species_info/poke2amu_learnsets.h"
 
 // Macros for ease of use.
 
@@ -172,6 +173,8 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .iconSprite = gMonIcon_Egg,
         .iconPalIndex = 1,
     },
+
+    #include "species_info/poke2amu.h"
 
     /* You may add any custom species below this point based on the following structure: */
 

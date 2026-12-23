@@ -1,0 +1,57 @@
+{
+  "cels" : [
+    {
+      "data" : "rZaNcqwgDIWJAUXWvX3\/t71J+EsU3a72zLQziN\/hBIKtc38qcN88Pgh+4IvHB8HPGX9pAJ\/eGzwHPQunr7mTGV3RX\/H00gVvpoxf41luqP3UmPc4nfFop2z8YtZ46CqveMSL5RsfhIe5qyYL0y\/4EAKvOc\/WgB7xjDsSuxEEqhPmhUWo\/CIDRA97XPOqTlqm4PlHDHwIpt0mBHMa4FtxEKLhs4E9ugk5kH7ilUHHm4E5jSOuzx3isuPJgDaFtmUiwQjvBUDlM14DQCg4GYxw4Vn02rLAYgXEe3qDOpANBji3h9AIEWACKxozzzUwH454PncsVeJkhVPjaQoGuLQA5ZIAMaJVjMK3AG7Eo2fxPjFgRM+4e9mAFkfvRnxgA94EfxCngjrDIQYOMhkULCt7ZcGLM5vl9stzgXtcGUiINuCOdNYAqHDQePvti0sroVxrfX9yvl58WVkMaggoEZZ8p+qXpfPs4Pfrtxow87WvtQFVn7eIOrUb2PrpAyJ70Lpa81hWWGZVgcX54Kkz1N1oBrJ85UPwA1H7SMYYTYAZFM+tKwZhQINk5EynAej8mJdPrRUdVV2DDCDuDXI2+XbQAzhI1xjlil3ywaM6GdQ1yh0CqGWoAuhs+OMHchUUH3Y898GrOrQj5A8cByjxXZfOn2OmbXslkCJmE6DwKSXVmWXEfMj8trFB4gizCcDZBegGbVQOhVdJYpAjRNXD2WBLb4BqoEYUoPKvLUdYqbR+ifgGM\/E2\/LvzIs2ndV3NVrkLvgRAMSAxzwborGD713k9agGKwUsM9nhec4PBqAVA2VUxOOKMbDAayc0yBunEAMYjkMsdPvLnKnezGqSvDfgPJWu9y+d\/g1D4dIcXPedX6p00boDPIpz1iMdscDM+faxQeHdLsqpswq31s2QXHvIPcDF4yD\/CH\/PuIV70Hw==",
+      "encoding" : "zlib-base64",
+      "frame" : 0,
+      "layer" : 0
+    },
+    {
+      "data" : "5ZbbcoMwDEQtZIPtkPb\/\/7aSfEEyJp2QvnVnygyYs1r5QuPcnwrcO49Pgm944\/FJ8H3FvzSA396bPAc9CpevuYsR3dFf8fTSC94MGb\/Os9xU49Cc97hAfxs0A4jG2cavZuCD8LAeas5lRCEzPoTANdfVGgDhNOJ+48mAc64bi1C5kAGihxGf8pyg4eVPDKi6G3HN63kK0fDFwK4KLAjmEfhjclT5bmBWAwjnhpzmsRlA3AaeDGhSaFoWElDxBb33NlBf98YXvAWAUHEyKMUNXhpg0WvbBpsVEO\/pDUQxGLJXPgiNEKk9sKJ75rkH5sMZL+uOtUtcrHDpPA3BBJclpFwSIEa0ilH4HsDNeJ5T73meGDCiZ7x72YCKo3czPrABT4I\/iVNBG+EQEwcZDAqWyl5ZcHFmi9xYnhsccWUgIfoN70hnDYAaB433q68uvYV6rPX+L\/mO5mtlMWghoEbYyplqX5aDZwc\/1u89YOHbvtYG1H2ZItqph4Htnz4gMgd9V2sea4VtVR1YnBeedoY6G91Ayjc+BD8RbR\/JGKMJsILieeuKQZjQIBk502UAWj\/mgR2saKlaDTKAOBqUbPLtoAdwku4xyhF7yQePamVQ9yhnCKC1oRqgteGPH8hRUHwYeN4Hj+bQl5A\/cBygxneHdP4SM+\/7I4M0sZoAlc85q51Z75gPhd93NsgcYTUBOLsAh0G\/q4vCVbIYlAhR7eFisOcnQDNQdxSg8Y+9REjU2nGI+AQz8TT88+BFms8pJUDXBe4FXwOgGJAqnxRfka+D13c9QDV4iMGIl5o7TO56AJRZLQZnnpAdZndysozBnHfDP3s1w7wDgubzjL9WPZvNIF8EeCGQ31dlW93heZExpdz1tgHzB57fxz\/lMSHy1rtb3qFMQbrZvajy6RM+5XSbLwb4mQGWy01hwnq5KeyX\/60f",
+      "encoding" : "zlib-base64",
+      "frame" : 1,
+      "layer" : 0
+    }
+  ],
+  "format" : "openpixel",
+  "frames" : [
+    {
+      "duration" : 100
+    },
+    {
+      "duration" : 100
+    }
+  ],
+  "layers" : [
+    {
+      "locked" : false,
+      "name" : "Layer 1",
+      "visible" : true
+    }
+  ],
+  "name" : "pirolamar_front",
+  "palette" : [
+    "transparent",
+    "#281018",
+    "#782028",
+    "#b83028",
+    "#e85028",
+    "#f88040",
+    "#b87860",
+    "#e8b880",
+    "#f8e8c0",
+    "#f06010",
+    "#f8a018",
+    "#f8d830",
+    "#f8f890",
+    "#f0c020",
+    "#f8f8f8",
+    "#503048"
+  ],
+  "size" : [
+    64,
+    64,
+    1
+  ],
+  "version" : 1
+}
