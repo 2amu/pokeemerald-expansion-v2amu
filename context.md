@@ -17,6 +17,7 @@
 
 ## Alcance
 - **Visión completa:** Esmeralda con Pokémon inventados por Samu, personajes nuevos y mejoras, sin rehacer la región.
+- **Forma de avanzar (acordado 2026-12-23):** paso a paso: ir creando Pokémon y decidiendo dónde salen, cambiar las skins de los protagonistas y del profesor de la presentación, y añadir algún NPC.
 - **Primer hito:** [abierto] (depende de Samu). Antes de cualquier hito: entorno montado y ROM base compilando y arrancando.
 - **Fuera del alcance:** región nueva o reescribir la historia principal (acordado 2026-12-09). Distribuir la ROM (solo se podría compartir un parche, nunca la ROM).
 - **Flujo de trabajo:** editar código/datos/mapas → `make` → probar el `.gba` en emulador.
@@ -49,6 +50,8 @@
 - [Bowie](docs-poke2amu/fakemon/bowie/ficha.md) (Normal, primera de tres fases), en la Ruta 101 de momento; integrado con datos aprobados, falta probarlo; la fase 3, aparcada.
 - [Pancho](docs-poke2amu/fakemon/pancho/ficha.md) (Normal, segunda fase de Bowie, evoluciona al nivel 18): todos los gráficos hechos y aprobados; integrado con datos provisionales (2026-12-13), falta probarlo en mGBA. Huella y grito, provisionales.
 - Chiwawú (Agua, tercera fase de Bowie): frontal y espalda listos de momento (2026-12-23), en `docs-poke2amu/fakemon/chiwawu/` (`front.png`, `back.png`). Resto de gráficos listos en `sprites/` (seguidor aprobado, shiny granate, icono azul; 2026-12-23). Integrado el 2026-12-23 y compila: Agua, 550 de total, evoluciona de Pancho al 37, aprende Hidroariete al evolucionar (Surf solo por MO). Falta probarlo en mGBA.
+
+- **Acordado 2026-12-23:** Bowie es inicial, en el hueco de Mudkip (el rival actúa como si hubieras elegido Mudkip).
 
 ### Gráficos
 - Pirolamar: sprites dibujados con Claude y OpenPixel a partir de un concepto de Samu, aprobados el 2026-12-10.

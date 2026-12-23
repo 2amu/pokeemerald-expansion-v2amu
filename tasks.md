@@ -70,4 +70,11 @@
 - [x] Datos e integración de Chiwawú → Agua; 80/115/70/100/80/105 (PS/At/Def/At.esp/Def.esp/Vel = 550), decididas por Samu; evoluciona de Pancho al 32; Hidroariete al evolucionar y Surf solo por MO; Torrente / Nado Rápido. Compila.
 - [ ] Probar Chiwawú en mGBA (Samu).
 
+## Sesión 2026-12-23: inicial y siguientes pasos
+- [x] Bowie como inicial en el hueco de Mudkip → `src/starter_choose.c`; **validado por Samu (2026-12-23)**.
+- [ ] Cambiar en la presentación la skin del profesor y el Pokémon que muestra.
+- [ ] Cambiar las skins de los protagonistas.
+- [ ] Añadir algún NPC nuevo.
+- [ ] Seguir creando Pokémon e ir decidiendo dónde aparece cada uno.
+
 ## Aparcado
