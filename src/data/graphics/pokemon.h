@@ -27701,6 +27701,48 @@ const u32 gObjectEventPic_Substitute[] = INCGFX_COMP("graphics/pokemon/question_
 #endif
 #endif //P_FOOTPRINTS
 
+    const u32 gMonFrontPic_Bowie[] = INCGFX_U32("graphics/pokemon/bowie/anim_front.png", ".4bpp.smol");
+    const u16 gMonPalette_Bowie[] = INCGFX_U16("graphics/pokemon/bowie/normal.pal", ".gbapal");
+    const u32 gMonBackPic_Bowie[] = INCGFX_U32("graphics/pokemon/bowie/back.png", ".4bpp.smol");
+    const u16 gMonShinyPalette_Bowie[] = INCGFX_U16("graphics/pokemon/bowie/shiny.pal", ".gbapal");
+    const u8 gMonIcon_Bowie[] = INCGFX_U8("graphics/pokemon/bowie/icon.png", ".4bpp.rlfast");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Bowie[] = INCGFX_U8("graphics/pokemon/bowie/footprint.png", ".1bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Bowie[] = INCGFX_COMP("graphics/pokemon/bowie/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+    const u16 gOverworldPalette_Bowie[] = INCGFX_U16("graphics/pokemon/bowie/overworld_normal.pal", ".gbapal");
+    const u16 gShinyOverworldPalette_Bowie[] = INCGFX_U16("graphics/pokemon/bowie/overworld_shiny.pal", ".gbapal");
+#endif
+#endif //P_FOOTPRINTS
+
+    const u32 gMonFrontPic_Pancho[] = INCGFX_U32("graphics/pokemon/pancho/anim_front.png", ".4bpp.smol");
+    const u16 gMonPalette_Pancho[] = INCGFX_U16("graphics/pokemon/pancho/normal.pal", ".gbapal");
+    const u32 gMonBackPic_Pancho[] = INCGFX_U32("graphics/pokemon/pancho/back.png", ".4bpp.smol");
+    const u16 gMonShinyPalette_Pancho[] = INCGFX_U16("graphics/pokemon/pancho/shiny.pal", ".gbapal");
+    const u8 gMonIcon_Pancho[] = INCGFX_U8("graphics/pokemon/pancho/icon.png", ".4bpp.rlfast");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Pancho[] = INCGFX_U8("graphics/pokemon/pancho/footprint.png", ".1bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Pancho[] = INCGFX_COMP("graphics/pokemon/pancho/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+    const u16 gOverworldPalette_Pancho[] = INCGFX_U16("graphics/pokemon/pancho/overworld_normal.pal", ".gbapal");
+    const u16 gShinyOverworldPalette_Pancho[] = INCGFX_U16("graphics/pokemon/pancho/overworld_shiny.pal", ".gbapal");
+#endif
+#endif //P_FOOTPRINTS
+
+    const u32 gMonFrontPic_Chiwawu[] = INCGFX_U32("graphics/pokemon/chiwawu/anim_front.png", ".4bpp.smol");
+    const u16 gMonPalette_Chiwawu[] = INCGFX_U16("graphics/pokemon/chiwawu/normal.pal", ".gbapal");
+    const u32 gMonBackPic_Chiwawu[] = INCGFX_U32("graphics/pokemon/chiwawu/back.png", ".4bpp.smol");
+    const u16 gMonShinyPalette_Chiwawu[] = INCGFX_U16("graphics/pokemon/chiwawu/shiny.pal", ".gbapal");
+    const u8 gMonIcon_Chiwawu[] = INCGFX_U8("graphics/pokemon/chiwawu/icon.png", ".4bpp.rlfast");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Chiwawu[] = INCGFX_U8("graphics/pokemon/chiwawu/footprint.png", ".1bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Chiwawu[] = INCGFX_COMP("graphics/pokemon/chiwawu/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+    const u16 gOverworldPalette_Chiwawu[] = INCGFX_U16("graphics/pokemon/chiwawu/overworld_normal.pal", ".gbapal");
+    const u16 gShinyOverworldPalette_Chiwawu[] = INCGFX_U16("graphics/pokemon/chiwawu/overworld_shiny.pal", ".gbapal");
+#endif
+#endif //P_FOOTPRINTS
+
     const u32 gMonFrontPic_Egg[] = INCGFX_U32("graphics/pokemon/egg/anim_front.png", ".4bpp.smol");
     const u16 gMonPalette_Egg[] = INCGFX_U16("graphics/pokemon/egg/normal.pal", ".gbapal");
     const u8 gMonIcon_Egg[] = INCGFX_U8("graphics/pokemon/egg/icon.png", ".4bpp.rlfast");

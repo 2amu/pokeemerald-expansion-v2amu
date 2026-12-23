@@ -1,0 +1,48 @@
+{
+  "cels" : [
+    {
+      "data" : "3VRbDgMhCDRKjPVn7n\/bAuqugG362ZY+wjIjCi6T0ieGaAZ8RFscgF4aE9B7ISoH6\/ybhNJ7B\/jLD8uDONvZcoYsuLyyH1FovF2VHdlDmu6O6zLFxckO5ihpWDaQ9J4gR+MoV3WGibqUKWUf8ZLlM\/oyKre41JUz7moNOnuWR7fB2XYCWsANYeAaRS1yL64DWDj\/1YoR2RNUojq2WK8GNlyTUtXSxp1ZnAlivLo1vfN5lhsvTa92ElBsC3GtY6dhndcuH85i2jd44UoIvU+4kwHxbiS6+xH\/dUM0Az7+bP7t2xnxL9AHj1t9sPN\/0IfD\/G+4H++gD56w8Esf\/HxbfUB6qw9x\/r0+uBY5fTjMv9WHV\/N\/JbD2x\/rwBA==",
+      "encoding" : "zlib-base64",
+      "frame" : 0,
+      "layer" : 0
+    }
+  ],
+  "format" : "openpixel",
+  "frames" : [
+    {
+      "duration" : 100
+    }
+  ],
+  "layers" : [
+    {
+      "locked" : false,
+      "name" : "Layer 1",
+      "visible" : true
+    }
+  ],
+  "name" : "chiwawu_icon",
+  "palette" : [
+    "transparent",
+    "#737373",
+    "#bdbdbd",
+    "#ffffff",
+    "#416a94",
+    "#6294a4",
+    "#a4c5ff",
+    "#ee739c",
+    "#d56241",
+    "#bda45a",
+    "#f6e629",
+    "#f6f6ac",
+    "#d5d56a",
+    "#f69429",
+    "#62625a",
+    "#414141"
+  ],
+  "size" : [
+    32,
+    64,
+    1
+  ],
+  "version" : 1
+}

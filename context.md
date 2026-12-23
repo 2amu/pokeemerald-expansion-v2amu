@@ -1,6 +1,6 @@
 # Contexto del proyecto: poke2amu (nombre provisional)
 
-> Última actualización: 2026-12-10 (textos en español trasladados en `feat/spanish-text`, pendiente de probar).
+> Última actualización: 2026-12-10 (juego en español en `poke2amu`).
 > Una sola línea: el historial de cambios no va aquí, va en `tasks.md` y en las decisiones.
 
 **Marcas que se usan en este fichero:**
@@ -39,11 +39,19 @@
 
 ### Idioma del juego
 - **Acordado 2026-12-10:** juego en español sobre expansion 1.18.0, trasladando los textos de [Pokeemerald Base Hispana](https://github.com/ivaantxo/Pokeemerald-Base-Hispana) (créditos en `docs-poke2amu/credits.md`).
-- **Hecho en `feat/spanish-text`, sin validar:** unas 18.750 cadenas trasladadas; la ROM compila. Cambios que no son texto: `GAME_LANGUAGE` a español, `TYPE_NAME_LENGTH` de 8 a 10 y el calificativo detrás del nombre en combate ("Poochyena salvaje", `src/battle_message.c`).
+- **Hecho y en `poke2amu` (PR #1, 2026-12-10), probado por Samu:** unas 18.750 cadenas trasladadas; la ROM compila. Cambios que no son texto: `GAME_LANGUAGE` a español, `TYPE_NAME_LENGTH` de 8 a 10 y el calificativo detrás del nombre en combate ("Poochyena salvaje", `src/battle_message.c`).
 - **Pendiente:** unas 500 frases siguen en inglés (Match Call, funciones nuevas de expansion y textos sueltos; los mensajes de combate ya están); textos dibujados en imágenes; revisar en pantalla que nada se salga de su cuadro.
 - Los tests de expansion que comparan textos en inglés dejarán de pasar (`make check`, no probado).
 
+### Pokémon propios
+- **Acordado 2026-12-10:** se crean uno a uno siguiendo `docs-poke2amu/flujo-fakemon.md`. El primero es [Pirolamar](docs-poke2amu/fakemon/pirolamar/ficha.md) (Fuego, sin evolución); integrado y probado. Aparece en la Cueva Granito (15 %) y la Senda Ígnea (20 %).
+- **Decidido 2026-12-11:** el Pokémon seguidor está activado y el shiny sale 1 de cada 2700.
+- [Bowie](docs-poke2amu/fakemon/bowie/ficha.md) (Normal, primera de tres fases), en la Ruta 101 de momento; integrado con datos aprobados, falta probarlo; la fase 3, aparcada.
+- [Pancho](docs-poke2amu/fakemon/pancho/ficha.md) (Normal, segunda fase de Bowie, evoluciona al nivel 18): todos los gráficos hechos y aprobados; integrado con datos provisionales (2026-12-13), falta probarlo en mGBA. Huella y grito, provisionales.
+- Chiwawú (Agua, tercera fase de Bowie): frontal y espalda listos de momento (2026-12-23), en `docs-poke2amu/fakemon/chiwawu/` (`front.png`, `back.png`). Resto de gráficos listos en `sprites/` (seguidor aprobado, shiny granate, icono azul; 2026-12-23). Integrado el 2026-12-23 y compila: Agua, 550 de total, evoluciona de Pancho al 37, aprende Hidroariete al evolucionar (Surf solo por MO). Falta probarlo en mGBA.
+
 ### Gráficos
+- Pirolamar: sprites dibujados con Claude y OpenPixel a partir de un concepto de Samu, aprobados el 2026-12-10.
 - **[abierto]** De dónde salen los sprites de Pokémon y personajes (dibujo propio, recursos de la comunidad con créditos o mezcla). Depende de que Samu lo investigue.
 
 ## Decisiones técnicas

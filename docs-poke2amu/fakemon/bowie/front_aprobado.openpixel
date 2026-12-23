@@ -1,0 +1,45 @@
+{
+  "cels" : [
+    {
+      "data" : "7ZVRjoMwDEQZWGwncP\/zru0EGmhFjKrdL0ZqJVq\/GROcMAx\/JZjOvwwRFRKU6FCPRClkUElQ5Wsjek3BBojEGiD2eqSSiyivlSfeDcBhnlPD1wYgzGFeEux+mwbAHOUdl8S2YLZ0zvM9nlkUJxFRC8WtmXj7ils6cRJLTalcReOTp\/kX24dv8uTV9VNcKG4Apg2o2gyiDZz5zSDKi7wZUJxHks2ADz4h3HevWXBRw1PgANBnrek6cM7Dp3jP5+4BoME8cw336lFVwwMTjIQZM9nwNsXmMQ4RfpZ1WVbl4XHH6oAB6vBBA98MYKt5ySsG33eYpulTAz1eKbHxxfRT+MMj6\/M\/xrOdn0DZem0L\/SMYFu+P2lyY16XhfRbG4ULYJ664rEvOvN1CGaVrXqjV6jw3PHfi89ryWYfBGvA\/bQrHS9z4g4HmtwYdWvmcl3UzsHY9P8fPbeXdYCxvYPL4vYGeKr8PiRnkm7wavF6Tm0GYd4PXjOG2gdYeRtQW8RveW7j3AM47xA4ShBdg+bDDgnTZPuHiT8JX9KNHjx49+jf9Ag==",
+      "encoding" : "zlib-base64",
+      "frame" : 0,
+      "layer" : 0
+    }
+  ],
+  "format" : "openpixel",
+  "frames" : [
+    {
+      "duration" : 100
+    }
+  ],
+  "layers" : [
+    {
+      "locked" : false,
+      "name" : "Layer 1",
+      "visible" : true
+    }
+  ],
+  "name" : "bowie_front",
+  "palette" : [
+    "transparent",
+    "#301818",
+    "#684038",
+    "#101018",
+    "#f8f8f8",
+    "#783830",
+    "#f8f0e0",
+    "#f0d8c0",
+    "#e0b8a0",
+    "#b88878",
+    "#f0a090",
+    "#d08070",
+    "#a05850"
+  ],
+  "size" : [
+    64,
+    64,
+    1
+  ],
+  "version" : 1
+}

@@ -1,0 +1,46 @@
+{
+  "cels" : [
+    {
+      "data" : "7ZWBisMgDIb9o9T26t7\/dS\/R2Q1qEtoxuAMzWBlfqp+auBBm\/J1AcAO3YXBTABzfY\/7+GPAEz09SdPzR++ydhIKUnIb7Y5RA8Pw4Jej8o\/fFiylUPxA1f9LWRymRsUEej8QR73MRhKoXGmau+pd9L5a\/wxn\/lP0+37a98Ef1c3idoFjnb3Pswg0\/j1csGbjFeQJeoeXv8WLur8mlMmSBP3WHcZmHWt+Ph13\/NpfxC25xSGsQl37d4XOFeFxStlU6ZN200\/G49B8hqqfLiGoLhjOjtb3dfp1a2OMtp10Aevs7PEZZQow6F\/khXwlbW1zNPO2vx0PX0wVdHuv1SNoCbH6MLrubRvVj815h9EwK13nsON7gwDH2q04u8IAl9\/HzMprA44eeImjzprcsMvSoQzwufjlJTsqav83pLa7zijP7Kd3lckZZ+g8xt1Ve5M0Lz3O+zOvtZfh5nP1yrt1BvL9Df5t3Ldtf5S0l6\/4OF78+vuZv8s\/969Ck+5scS0cYNqjLDyvo\/gbvSfq\/t83xGhTa\/N\/kT2TZ2\/ztUsLwfvoynzFjxowZM2b8m\/gF",
+      "encoding" : "zlib-base64",
+      "frame" : 0,
+      "layer" : 0
+    }
+  ],
+  "format" : "openpixel",
+  "frames" : [
+    {
+      "duration" : 100
+    }
+  ],
+  "layers" : [
+    {
+      "locked" : false,
+      "name" : "Layer 1",
+      "visible" : true
+    }
+  ],
+  "name" : "pancho_overworld",
+  "palette" : [
+    "transparent",
+    "#281010",
+    "#f8f0e0",
+    "#f8d0b8",
+    "#e0a890",
+    "#b87868",
+    "#f8a088",
+    "#d07060",
+    "#7a3a28",
+    "#f8f8f8",
+    "#c0c068",
+    "#888848",
+    "#585030",
+    "#a85040"
+  ],
+  "size" : [
+    192,
+    32,
+    1
+  ],
+  "version" : 1
+}

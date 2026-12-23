@@ -71,3 +71,216 @@
         .levelUpLearnset = sPirolamarLevelUpLearnset,
         .teachableLearnset = sPirolamarTeachableLearnset,
     },
+
+    // Datos provisionales. Primera de tres fases.
+    [SPECIES_BOWIE] =
+    {
+        .baseHP        = 45,
+        .baseAttack    = 50,
+        .baseDefense   = 35,
+        .baseSpeed     = 70,
+        .baseSpAttack  = 40,
+        .baseSpDefense = 40,
+        .types = MON_TYPES(TYPE_NORMAL),
+        .catchRate = 190,
+        .expYield = 56,
+        .evYield_Speed = 1,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 15,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
+        .abilities = { ABILITY_RUN_AWAY, ABILITY_NONE, ABILITY_RATTLED },
+        .bodyColor = BODY_COLOR_WHITE,
+        .speciesName = _("Bowie"),
+        .cryId = CRY_BOWIE,
+        .natDexNum = NATIONAL_DEX_BOWIE,
+        .categoryName = _("Cachorro"),
+        .height = 3,
+        .weight = 25,
+        .description = COMPOUND_STRING(
+            "Es muy pequeño, pero planta cara a\n"
+            "rivales enormes. Con sus grandes orejas\n"
+            "oye llegar a su Entrenador mucho antes\n"
+            "de poder verlo."),
+        .pokemonScale = 476,
+        .pokemonOffset = 18,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Bowie,
+        .frontPicSize = MON_COORDS_SIZE(40, 48),
+        .frontPicYOffset = 11,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 12),
+            ANIMCMD_FRAME(0, 12),
+            ANIMCMD_FRAME(1, 12),
+            ANIMCMD_FRAME(0, 12),
+            ANIMCMD_FRAME(1, 12),
+            ANIMCMD_FRAME(0, 12),
+        ),
+        .frontAnimId = ANIM_V_STRETCH,
+        .backPic = gMonBackPic_Bowie,
+        .backPicSize = MON_COORDS_SIZE(48, 64),
+        .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_CONCAVE_ARC_SMALL,
+        .palette = gMonPalette_Bowie,
+        .shinyPalette = gMonShinyPalette_Bowie,
+        .iconSprite = gMonIcon_Bowie,
+        .iconPalIndex = 2,
+        SHADOW(0, 2, SHADOW_SIZE_S)
+        FOOTPRINT(Bowie)
+        OVERWORLD(
+            sPicTable_Bowie,
+            SIZE_32x32,
+            SHADOW_SIZE_S,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Bowie,
+            gShinyOverworldPalette_Bowie
+        )
+        .levelUpLearnset = sBowieLevelUpLearnset,
+        .teachableLearnset = sBowieTeachableLearnset,
+        .evolutions = EVOLUTION({EVO_LEVEL, 18, SPECIES_PANCHO}),
+    },
+
+    // Datos provisionales. Segunda de tres fases.
+    [SPECIES_PANCHO] =
+    {
+        .baseHP        = 60,
+        .baseAttack    = 85,
+        .baseDefense   = 55,
+        .baseSpeed     = 85,
+        .baseSpAttack  = 45,
+        .baseSpDefense = 60,
+        .types = MON_TYPES(TYPE_NORMAL),
+        .catchRate = 120,
+        .expYield = 90,
+        .evYield_Attack = 1,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 15,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
+        .abilities = { ABILITY_INTIMIDATE, ABILITY_NONE, ABILITY_RATTLED },
+        .bodyColor = BODY_COLOR_WHITE,
+        .speciesName = _("Pancho"),
+        .cryId = CRY_PANCHO,
+        .natDexNum = NATIONAL_DEX_PANCHO,
+        .categoryName = _("Soldadito"),
+        .height = 4,
+        .weight = 55,
+        .description = COMPOUND_STRING(
+            "Su chaleco de camuflaje le hace creerse\n"
+            "un soldado de élite. Ladra órdenes a\n"
+            "rivales mucho más grandes y jamás\n"
+            "retrocede."),
+        .pokemonScale = 476,
+        .pokemonOffset = 18,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Pancho,
+        .frontPicSize = MON_COORDS_SIZE(48, 48),
+        .frontPicYOffset = 2,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 12),
+            ANIMCMD_FRAME(0, 12),
+            ANIMCMD_FRAME(1, 12),
+            ANIMCMD_FRAME(0, 12),
+            ANIMCMD_FRAME(1, 12),
+            ANIMCMD_FRAME(0, 12),
+        ),
+        .frontAnimId = ANIM_V_STRETCH,
+        .backPic = gMonBackPic_Pancho,
+        .backPicSize = MON_COORDS_SIZE(48, 64),
+        .backPicYOffset = 0,
+        .backAnimId = BACK_ANIM_CONCAVE_ARC_SMALL,
+        .palette = gMonPalette_Pancho,
+        .shinyPalette = gMonShinyPalette_Pancho,
+        .iconSprite = gMonIcon_Pancho,
+        .iconPalIndex = 5,
+        SHADOW(0, 2, SHADOW_SIZE_S)
+        FOOTPRINT(Pancho)
+        OVERWORLD(
+            sPicTable_Pancho,
+            SIZE_32x32,
+            SHADOW_SIZE_S,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Pancho,
+            gShinyOverworldPalette_Pancho
+        )
+        .levelUpLearnset = sPanchoLevelUpLearnset,
+        .teachableLearnset = sPanchoTeachableLearnset,
+        .evolutions = EVOLUTION({EVO_LEVEL, 37, SPECIES_CHIWAWU}),
+    },
+
+    // Tercera de tres fases.
+    [SPECIES_CHIWAWU] =
+    {
+        .baseHP        = 80,
+        .baseAttack    = 115,
+        .baseDefense   = 70,
+        .baseSpeed     = 105,
+        .baseSpAttack  = 100,
+        .baseSpDefense = 80,
+        .types = MON_TYPES(TYPE_WATER),
+        .catchRate = 45,
+        .expYield = 240,
+        .evYield_Attack = 2,
+        .evYield_Speed = 1,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 15,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD),
+        .abilities = { ABILITY_TORRENT, ABILITY_NONE, ABILITY_SWIFT_SWIM },
+        .bodyColor = BODY_COLOR_WHITE,
+        .speciesName = _("Chiwawú"),
+        .cryId = CRY_CHIWAWU,
+        .natDexNum = NATIONAL_DEX_CHIWAWU,
+        .categoryName = _("Surfista"),
+        .height = 6,
+        .weight = 90,
+        .description = COMPOUND_STRING(
+            "No se separa de su tabla de surf. Se\n"
+            "ajusta las gafas antes de lanzarse sobre\n"
+            "la ola más alta y protege desde ella a\n"
+            "quien cae al agua."),
+        .pokemonScale = 476,
+        .pokemonOffset = 18,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Chiwawu,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 3,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 12),
+            ANIMCMD_FRAME(0, 12),
+            ANIMCMD_FRAME(1, 12),
+            ANIMCMD_FRAME(0, 12),
+            ANIMCMD_FRAME(1, 12),
+            ANIMCMD_FRAME(0, 12),
+        ),
+        .frontAnimId = ANIM_V_STRETCH,
+        .backPic = gMonBackPic_Chiwawu,
+        .backPicSize = MON_COORDS_SIZE(56, 64),
+        .backPicYOffset = 1,
+        .backAnimId = BACK_ANIM_CONCAVE_ARC_SMALL,
+        .palette = gMonPalette_Chiwawu,
+        .shinyPalette = gMonShinyPalette_Chiwawu,
+        .iconSprite = gMonIcon_Chiwawu,
+        .iconPalIndex = 3,
+        SHADOW(0, 2, SHADOW_SIZE_M)
+        FOOTPRINT(Chiwawu)
+        OVERWORLD(
+            sPicTable_Chiwawu,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Chiwawu,
+            gShinyOverworldPalette_Chiwawu
+        )
+        .levelUpLearnset = sChiwawuLevelUpLearnset,
+        .teachableLearnset = sChiwawuTeachableLearnset,
+    },

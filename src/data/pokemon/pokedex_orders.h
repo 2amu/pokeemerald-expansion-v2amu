@@ -84,6 +84,7 @@ const enum NationalDexOrder gPokedexOrder_Alphabetical[] =
     NATIONAL_DEX_BONSLY,
     NATIONAL_DEX_BOUFFALANT,
     NATIONAL_DEX_BOUNSWEET,
+    NATIONAL_DEX_BOWIE,
     NATIONAL_DEX_BRAIXEN,
     NATIONAL_DEX_BRAMBLEGHAST,
     NATIONAL_DEX_BRAMBLIN,
@@ -135,6 +136,7 @@ const enum NationalDexOrder gPokedexOrder_Alphabetical[] =
     NATIONAL_DEX_CHESNAUGHT,
     NATIONAL_DEX_CHESPIN,
     NATIONAL_DEX_CHEWTLE,
+    NATIONAL_DEX_CHIWAWU,
     NATIONAL_DEX_CHI_YU,
     NATIONAL_DEX_CHIEN_PAO,
     NATIONAL_DEX_CHIKORITA,
@@ -651,6 +653,7 @@ const enum NationalDexOrder gPokedexOrder_Alphabetical[] =
     NATIONAL_DEX_PALOSSAND,
     NATIONAL_DEX_PALPITOAD,
     NATIONAL_DEX_PANCHAM,
+    NATIONAL_DEX_PANCHO,
     NATIONAL_DEX_PANGORO,
     NATIONAL_DEX_PANPOUR,
     NATIONAL_DEX_PANSAGE,
@@ -1206,6 +1209,7 @@ const enum NationalDexOrder gPokedexOrder_Weight[] =
     NATIONAL_DEX_SKWOVET,
     NATIONAL_DEX_ELDEGOSS,
     NATIONAL_DEX_PAWMI,
+    NATIONAL_DEX_BOWIE, // 2.5 kg
     // 5.7 lbs / 2.6 kg
     NATIONAL_DEX_LOTAD,
     // 6.2 lbs / 2.8 kg
@@ -1345,6 +1349,7 @@ const enum NationalDexOrder gPokedexOrder_Weight[] =
     NATIONAL_DEX_PARAS,
     NATIONAL_DEX_WUGTRIO,
     // 12.1 lbs / 5.5 kg
+    NATIONAL_DEX_PANCHO, // 5.5 kg
     NATIONAL_DEX_JIGGLYPUFF,
     NATIONAL_DEX_NINCADA,
     NATIONAL_DEX_COMBEE,
@@ -1499,6 +1504,7 @@ const enum NationalDexOrder gPokedexOrder_Weight[] =
     NATIONAL_DEX_CHESPIN,
     NATIONAL_DEX_HOOPA,//_CONFINED,
     NATIONAL_DEX_RABOOT,
+    NATIONAL_DEX_CHIWAWU, // 9.0 kg
     NATIONAL_DEX_PIROLAMAR, // 9.2 kg
     // 20.3 lbs / 9.2 kg
     NATIONAL_DEX_ROCKRUFF,
@@ -2992,6 +2998,7 @@ const enum NationalDexOrder gPokedexOrder_Height[] =
     NATIONAL_DEX_SINISTCHA,
     NATIONAL_DEX_TERAPAGOS,//_NORMAL
     // 1'00" / 0.3m
+    NATIONAL_DEX_BOWIE,
     NATIONAL_DEX_CATERPIE,
     NATIONAL_DEX_WEEDLE,
     NATIONAL_DEX_PIDGEY,
@@ -3159,6 +3166,7 @@ const enum NationalDexOrder gPokedexOrder_Height[] =
     //NATIONAL_DEX_TERAPAGOS_TERASTAL,
     NATIONAL_DEX_PECHARUNT,
     // 0.4m
+    NATIONAL_DEX_PANCHO,
     NATIONAL_DEX_SPRIGATITO,
     NATIONAL_DEX_FUECOCO,
     NATIONAL_DEX_PAWMO,
@@ -3273,6 +3281,7 @@ const enum NationalDexOrder gPokedexOrder_Height[] =
     NATIONAL_DEX_MASCHIFF,
     NATIONAL_DEX_FRIGIBAX,
     // 2'00" / 0.6m
+    NATIONAL_DEX_CHIWAWU,
     NATIONAL_DEX_CHARMANDER,
     NATIONAL_DEX_KAKUNA,
     NATIONAL_DEX_SANDSHREW,

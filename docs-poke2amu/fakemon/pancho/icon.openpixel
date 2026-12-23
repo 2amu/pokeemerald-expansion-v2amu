@@ -1,0 +1,48 @@
+{
+  "cels" : [
+    {
+      "data" : "7ZTRCsMgDEWFNAZ8yP3\/v12MVlAz9rYN6gVJybk1KTWm9C0BbaU7rpzQVm4x4CBx7nHjArK8qT5gx6pEpFUUvA+9+DJZYN153VaEmc2lZli4VawSMcz7Bsi5G9A1G4DGRt8Rp4nPHfT6dKc\/8Le4lG6Yvw9k+dr1MKzY085LyEfdaIPB3RDxkUP0b6d2ER2uo5\/r3+efbKxVfb713A\/nfniGXg==",
+      "encoding" : "zlib-base64",
+      "frame" : 0,
+      "layer" : 0
+    }
+  ],
+  "format" : "openpixel",
+  "frames" : [
+    {
+      "duration" : 100
+    }
+  ],
+  "layers" : [
+    {
+      "locked" : false,
+      "name" : "Layer 1",
+      "visible" : true
+    }
+  ],
+  "name" : "pancho_icon",
+  "palette" : [
+    "transparent",
+    "#7b7b7b",
+    "#bdbdb4",
+    "#ffffff",
+    "#7b9c4a",
+    "#9ccd4a",
+    "#b4835a",
+    "#eec58b",
+    "#c5ac29",
+    "#f6f629",
+    "#d56241",
+    "#947bcd",
+    "#c5a4cd",
+    "#f69429",
+    "#62625a",
+    "#414141"
+  ],
+  "size" : [
+    32,
+    64,
+    1
+  ],
+  "version" : 1
+}
