@@ -7,4 +7,5 @@ Documentación propia del hack. `docs/` es de pokeemerald-expansion y no se toca
 - `credits.md` (cuando haga falta): origen y créditos de recursos de terceros.
 
 ## Índice
+- [Flujo para crear un Fakemon](flujo-fakemon.md)
 - [Créditos](credits.md)
