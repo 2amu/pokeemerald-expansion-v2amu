@@ -55,6 +55,7 @@
 - [Mantisuplex](docs-poke2amu/fakemon/mantisuplex/ficha.md) (Agua/Lucha, tercera fase de Langostin): todos los gráficos hechos, shiny grafito y cian (2026-12-24); faltan datos, grito e integración. Datos de la línea, en marcha: Mantisuplex suma 515 y la línea pelea con puñetazos rápidos, mucho ataque físico y poca defensa especial (Samu, 2026-12-26). Aprobados estadísticas, habilidades, movimientos, MT, niveles (20 y 38) y zona (Ruta 106, con caña); el detalle, en las fichas. Grito B y textos aprobados; los tres integrados (2026-12-26) y probados por Samu en mGBA.
 
 - **Acordado 2026-12-23:** Bowie es inicial, en el hueco de Mudkip (el rival actúa como si hubieras elegido Mudkip).
+- **Acordado 2026-12-26:** Piloswine se llama **Cmamo** y Mamoswine **Cmamut** (mismos gráficos y datos). Cmamo sale en la sala de hielo de la Cueva Cardumen (20 %, niveles 30 y 32) y evoluciona al nivel 40. Swinub no cambia y solo se consigue criando. También sale en la sala de entrada y en la interior (10 %, nivel 30). Los dos están en la Pokédex de Hoenn.
 
 ### Gráficos
 - Pirolamar: sprites dibujados con Claude y OpenPixel a partir de un concepto de Samu, aprobados el 2026-12-10.

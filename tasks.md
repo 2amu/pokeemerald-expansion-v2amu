@@ -101,5 +101,8 @@
 - [x] Shiny de Mantipunch y Mantisuplex → grafito y cian (`sprites/shiny.pal` de cada uno).
 - [x] Datos, grito e integración de Mantisuplex.
 - [x] Probar Langostin, Mantipunch y Mantisuplex en mGBA (Samu, 2026-12-26).
+- [x] Cmamo y Cmamut (Piloswine y Mamoswine renombrados) en la Cueva Cardumen, evolución al 40 (2026-12-26).
+- [x] Cmamo también en la entrada y el interior de la cueva; los dos en la Pokédex de Hoenn.
+- [ ] Probar Cmamo y Cmamut en mGBA (Samu).
 
 ## Aparcado

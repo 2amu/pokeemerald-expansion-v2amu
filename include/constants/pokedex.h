@@ -1318,6 +1318,8 @@ enum NationalDexOrder
     F(LANGOSTIN) \
     F(MANTIPUNCH) \
     F(MANTISUPLEX) \
+    F(PILOSWINE) \
+    F(MAMOSWINE) \
     F(JIRACHI) \
     F(DEOXYS)
 

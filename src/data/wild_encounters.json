@@ -8201,9 +8201,9 @@
                 "species": "SPECIES_SPHEAL"
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_PILOSWINE"
               },
               {
                 "min_level": 28,
@@ -8355,9 +8355,9 @@
                 "species": "SPECIES_SPHEAL"
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_PILOSWINE"
               },
               {
                 "min_level": 28,
@@ -9166,9 +9166,9 @@
                 "species": "SPECIES_SPHEAL"
               },
               {
-                "min_level": 28,
-                "max_level": 28,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 30,
+                "max_level": 30,
+                "species": "SPECIES_PILOSWINE"
               },
               {
                 "min_level": 28,
@@ -9176,9 +9176,9 @@
                 "species": "SPECIES_SPHEAL"
               },
               {
-                "min_level": 30,
-                "max_level": 30,
-                "species": "SPECIES_ZUBAT"
+                "min_level": 32,
+                "max_level": 32,
+                "species": "SPECIES_PILOSWINE"
               },
               {
                 "min_level": 30,
