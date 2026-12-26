@@ -50,6 +50,9 @@
 - [Bowie](docs-poke2amu/fakemon/bowie/ficha.md) (Normal, primera de tres fases), en la Ruta 101 de momento; integrado con datos aprobados, falta probarlo; la fase 3, aparcada.
 - [Pancho](docs-poke2amu/fakemon/pancho/ficha.md) (Normal, segunda fase de Bowie, evoluciona al nivel 18): todos los gráficos hechos y aprobados; integrado con datos provisionales (2026-12-13), falta probarlo en mGBA. Huella y grito, provisionales.
 - Chiwawú (Agua, tercera fase de Bowie): frontal y espalda listos de momento (2026-12-23), en `docs-poke2amu/fakemon/chiwawu/` (`front.png`, `back.png`). Resto de gráficos listos en `sprites/` (seguidor aprobado, shiny granate, icono azul; 2026-12-23). Integrado el 2026-12-23 y compila: Agua, 550 de total, evoluciona de Pancho al 37, aprende Hidroariete al evolucionar (Surf solo por MO). Falta probarlo en mGBA.
+- [Langostin](docs-poke2amu/fakemon/langostin/ficha.md) (Agua, primera de tres fases; las fases 2 y 3 serán Agua/Lucha): todos los gráficos aprobados (2026-12-23). Sin datos y sin integrar.
+- [Mantipunch](docs-poke2amu/fakemon/mantipunch/ficha.md) (Agua/Lucha, segunda fase de Langostin): todos los gráficos aprobados, shiny grafito y cian (2026-12-24); faltan datos, grito e integración.
+- [Mantisuplex](docs-poke2amu/fakemon/mantisuplex/ficha.md) (Agua/Lucha, tercera fase de Langostin): todos los gráficos hechos, shiny grafito y cian (2026-12-24); faltan datos, grito e integración. Datos de la línea, en marcha: Mantisuplex suma 515 y la línea pelea con puñetazos rápidos, mucho ataque físico y poca defensa especial (Samu, 2026-12-26). Aprobados estadísticas, habilidades, movimientos, MT, niveles (20 y 38) y zona (Ruta 106, con caña); el detalle, en las fichas. Grito B y textos aprobados; los tres integrados (2026-12-26) y probados por Samu en mGBA.
 
 - **Acordado 2026-12-23:** Bowie es inicial, en el hueco de Mudkip (el rival actúa como si hubieras elegido Mudkip).
 

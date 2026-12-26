@@ -77,4 +77,29 @@
 - [ ] Añadir algún NPC nuevo.
 - [ ] Seguir creando Pokémon e ir decidiendo dónde aparece cada uno.
 
+## Sesión 2026-12-23: Langostin (fase 1 de 3)
+> Rama `feat/langostin-family`.
+- [x] Frontal de Langostin → 44×41 px, `docs-poke2amu/fakemon/langostin/front.openpixel` (elegido el borrador 2, con el contorno limpio).
+- [x] Espalda de Langostin → cortada por abajo, `back.openpixel` (aprobada).
+- [x] Segundo fotograma del frontal → `anim_front.png` (aprobado).
+- [x] Shiny de Langostin → rojo coral y crema, ojos granate (`sprites/shiny.pal`).
+- [x] Icono (turquesa), huella y seguidor de Langostin, en `docs-poke2amu/fakemon/langostin/sprites/` (aprobados).
+- [x] Frontal de Mantipunch (fase 2) → 60×48 px, `docs-poke2amu/fakemon/mantipunch/front.openpixel` (aprobado).
+- [x] Espalda de Mantipunch → 64×47 px, versión alejada, `back.openpixel` (elegida por Samu).
+- [x] Segundo fotograma del frontal de Mantipunch → `anim_front.png` (aprobado).
+- [x] Icono (paleta 3), huella y seguidor de Mantipunch, en `docs-poke2amu/fakemon/mantipunch/sprites/` (aprobados).
+- [x] Estadísticas, habilidades, movimientos, MT, niveles y zona de la línea → en las fichas (Samu, 2026-12-26).
+- [x] Grito de los tres → opción B (Samu, 2026-12-26).
+- [x] Datos, grito e integración de Langostin (compila, 2026-12-26).
+- [x] Datos, grito e integración de Mantipunch.
+- [x] Frontal de Mantisuplex (fase 3, Agua/Lucha) → 64×56 px, `docs-poke2amu/fakemon/mantisuplex/front.openpixel` (aprobado, con un retoque de Samu).
+- [x] Espalda de Mantisuplex → borrador 4 (concepto de espaldas de Samu, ampliado un 12 % a petición suya), `back.openpixel`.
+- [x] Nombre de la fase 3 → Mantisuplex.
+- [x] Segundo fotograma del frontal de Mantisuplex → `anim_front.png`.
+- [x] Seguidor de Mantisuplex → en `docs-poke2amu/fakemon/mantisuplex/sprites/` (aprobado).
+- [x] Icono (paleta 3, en diagonal) y huella de Mantisuplex (aprobados).
+- [x] Shiny de Mantipunch y Mantisuplex → grafito y cian (`sprites/shiny.pal` de cada uno).
+- [x] Datos, grito e integración de Mantisuplex.
+- [x] Probar Langostin, Mantipunch y Mantisuplex en mGBA (Samu, 2026-12-26).
+
 ## Aparcado

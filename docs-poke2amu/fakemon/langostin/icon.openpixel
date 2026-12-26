@@ -1,0 +1,48 @@
+{
+  "cels" : [
+    {
+      "data" : "7ZTBDgIhDESbEOFQy\/z\/39rCwrKtetRomIWy4bUwHIDoQ0LvaAEgjwXWtWkotbgEA5i8a8XJiIZq0gXcCjqBakGqfvZTApeFa\/XVAKbMZ7lWKyWwmDth3dyZs+XBrM61MePmD2dcppy1nrDyQC1B5D44PZMev6m+wIflYP3AOTUwxsBTShnnSLE+Z5xjTHi\/\/9bP65\/vP7ULOK4nwvn8+0C+eL8P+334jh4=",
+      "encoding" : "zlib-base64",
+      "frame" : 0,
+      "layer" : 0
+    }
+  ],
+  "format" : "openpixel",
+  "frames" : [
+    {
+      "duration" : 100
+    }
+  ],
+  "layers" : [
+    {
+      "locked" : false,
+      "name" : "Layer 1",
+      "visible" : true
+    }
+  ],
+  "name" : "langostin_icon",
+  "palette" : [
+    "transparent",
+    "#838373",
+    "#bdbdbd",
+    "#ffffff",
+    "#bda441",
+    "#f6f629",
+    "#d56241",
+    "#f69429",
+    "#8b7bff",
+    "#624acd",
+    "#ee739c",
+    "#ffb4a4",
+    "#a4c5ff",
+    "#6aac9c",
+    "#62625a",
+    "#414141"
+  ],
+  "size" : [
+    32,
+    64,
+    1
+  ],
+  "version" : 1
+}

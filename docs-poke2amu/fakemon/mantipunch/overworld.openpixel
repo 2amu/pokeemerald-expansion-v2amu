@@ -1,0 +1,48 @@
+{
+  "cels" : [
+    {
+      "data" : "7ZaNjqMwDITt0ECXqu37v+15JgmUkp+m0nEnLVbLevlcZ2wHFJHT\/gvT5VK3Ypy+mHzBP5Ggie+i1Gm4gOQW4D1d4\/bce\/vwktf\/wt8CoqYltepWYfINhqXhyMbUOU2cvvRy3KW+DA0RK99GxH\/VXTRc7KsvRaZwMHIEbJtgM7W00ejJxlqc6nSm5TcI7ibusvpDDn7t49cxtngIQUVXMzpuN54GZ9KJRreDL+VY\/h\/srh9bwLulyBaXNDrKg0DRy3uH6pz1cXdwh+TrL3HTd4kCLbsVaCGTX0tscYklRnkmUPYTbnHUZ3tjHLFBCvUXuKZWokETtPn5hqgPOYjHtlr749z2HdLkfCSmKW2QXP1lToGw2xXpTZvpG\/VjLhTo1+fLu\/dXYIOzPr9Yvv4i52a2vkJe0GbfDo6Q0bLOoT2zrTS+629x71gd98esufor3LJDoOkLDUKPejhCdHnA6EoftxXidLhArv4aR3u8bY8p4Fz6Kg9By3hFujlqWuQV6q9w9uQKfeM8Z\/K3OEPW\/PIVv0X7lmOLzyV5La73e3o+zZPjOUdbkV\/nOqg+uUDwpJsPz8ThSSe3lySLw3gkZw2uDzVhzE9PuvkwJA5POjn13Z9mFf0Vrg9LG86X9ORo7qwpdxvt8Mzra\/DwhIeznZbOj3+RB30Y7VDRX+YI4akKC8ixPN59WHdtNpnaGjxGpVOSc3oo51RwPlROSWT3wzpf4nT79zCubnBlWW3+z63W1U\/4aaeddtppv87+AA==",
+      "encoding" : "zlib-base64",
+      "frame" : 0,
+      "layer" : 0
+    }
+  ],
+  "format" : "openpixel",
+  "frames" : [
+    {
+      "duration" : 100
+    }
+  ],
+  "layers" : [
+    {
+      "locked" : false,
+      "name" : "Layer 1",
+      "visible" : true
+    }
+  ],
+  "name" : "mantipunch_overworld",
+  "palette" : [
+    "transparent",
+    "#101018",
+    "#f84848",
+    "#f88080",
+    "#b83040",
+    "#f8e0a0",
+    "#f8f0c8",
+    "#d09868",
+    "#a86850",
+    "#704038",
+    "#40c8a8",
+    "#28a0a0",
+    "#207080",
+    "#585870",
+    "#f8f8f8",
+    "#d05868"
+  ],
+  "size" : [
+    192,
+    32,
+    1
+  ],
+  "version" : 1
+}

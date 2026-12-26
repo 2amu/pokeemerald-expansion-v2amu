@@ -2558,6 +2558,9 @@ enum PokemonCry
     CRY_BOWIE,
     CRY_PANCHO,
     CRY_CHIWAWU,
+    CRY_LANGOSTIN,
+    CRY_MANTIPUNCH,
+    CRY_MANTISUPLEX,
     CRY_COUNT,
 };
 

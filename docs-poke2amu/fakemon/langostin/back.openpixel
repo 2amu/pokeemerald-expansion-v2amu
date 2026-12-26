@@ -1,0 +1,46 @@
+{
+  "cels" : [
+    {
+      "data" : "7ZXbgoMgDEQdQKiX\/v\/vbi6k4FYUfdx1HlqRnmkSEh2GR\/9eiDGIxglwznlPHyE4UaArDKc8EEKMGKEcf3rF+3ihMY1sEIQ2vBiA9Hp9myFFFuFxpBSChW45CE\/sNBG+w5NBYlzCoBJwyjkKTiIwT3fJPu7iGlnOQv7KAqAk2IV4+gIH+WrVIhcxyr7lYKkEGN8sJSpcQggGe+Gd8KnNJ46\/+FsOXipAdogptXGtYR0eqlMQnjW0tdmH1sCSEN5+NpwLE6oA6BA+1ohThwEdZjHwvnSwbpyJe0FbLlfAUoOV6DgL7oUoR4isoD0cZUz4otlGGPI8IZRBkIYGZMwJRbuPINvzLAPtKilPGzIoBzzvz\/OMDS0Ows\/xCFeDJj9nPh3yNMIH\/DGuZzQBe3wPrgZxl+ewYkpnHSTt881zHxDc0X8yS795nD+Ii+CE14ew8e4C752+SYoB3XLdfJ4dXxkEoB9nbQMI12AWXNENnHmb3yupf1RRNwy4A1AWVzPAutIrD7ag6\/WKARbSuiqzWfRJkKXmlxv8UvPLNf79rvhq0aeMLPhadEpjxs6iU9v3Ka5Oz6NHj\/66fgA=",
+      "encoding" : "zlib-base64",
+      "frame" : 0,
+      "layer" : 0
+    }
+  ],
+  "format" : "openpixel",
+  "frames" : [
+    {
+      "duration" : 100
+    }
+  ],
+  "layers" : [
+    {
+      "locked" : false,
+      "name" : "Layer 1",
+      "visible" : true
+    }
+  ],
+  "name" : "langostin_back",
+  "palette" : [
+    "transparent",
+    "#101020",
+    "#40b8a8",
+    "#78e0b8",
+    "#288090",
+    "#185870",
+    "#f86818",
+    "#f8a050",
+    "#f8d890",
+    "#b83810",
+    "#b0c030",
+    "#983838",
+    "#682830",
+    "#f8f8f8"
+  ],
+  "size" : [
+    64,
+    64,
+    1
+  ],
+  "version" : 1
+}
