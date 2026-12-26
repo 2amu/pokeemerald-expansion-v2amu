@@ -284,3 +284,215 @@
         .levelUpLearnset = sChiwawuLevelUpLearnset,
         .teachableLearnset = sChiwawuTeachableLearnset,
     },
+
+    // Primera de tres fases.
+    [SPECIES_LANGOSTIN] =
+    {
+        .baseHP        = 50,
+        .baseAttack    = 70,
+        .baseDefense   = 60,
+        .baseSpeed     = 45,
+        .baseSpAttack  = 35,
+        .baseSpDefense = 40,
+        .types = MON_TYPES(TYPE_WATER),
+        .catchRate = 190,
+        .expYield = 62,
+        .evYield_Attack = 1,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 15,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_3),
+        .abilities = { ABILITY_IRON_FIST, ABILITY_SHELL_ARMOR, ABILITY_COMPOUND_EYES },
+        .bodyColor = BODY_COLOR_BLUE,
+        .speciesName = _("Langostin"),
+        .cryId = CRY_LANGOSTIN,
+        .natDexNum = NATIONAL_DEX_LANGOSTIN,
+        .categoryName = _("Galera"),
+        .height = 3,
+        .weight = 35,
+        .description = COMPOUND_STRING(
+            "Puede enrollarse sobre sí mismo y girar\n"
+            "como una rueda por la arena. Con sus\n"
+            "ojos de cruz distingue colores que\n"
+            "nadie más ve."),
+        .pokemonScale = 476,
+        .pokemonOffset = 18,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Langostin,
+        .frontPicSize = MON_COORDS_SIZE(48, 48),
+        .frontPicYOffset = 12,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 12),
+            ANIMCMD_FRAME(0, 12),
+            ANIMCMD_FRAME(1, 12),
+            ANIMCMD_FRAME(0, 12),
+            ANIMCMD_FRAME(1, 12),
+            ANIMCMD_FRAME(0, 12),
+        ),
+        .frontAnimId = ANIM_V_STRETCH,
+        .backPic = gMonBackPic_Langostin,
+        .backPicSize = MON_COORDS_SIZE(56, 40),
+        .backPicYOffset = 8,
+        .backAnimId = BACK_ANIM_CONCAVE_ARC_SMALL,
+        .palette = gMonPalette_Langostin,
+        .shinyPalette = gMonShinyPalette_Langostin,
+        .iconSprite = gMonIcon_Langostin,
+        .iconPalIndex = 0,
+        SHADOW(0, 2, SHADOW_SIZE_S)
+        FOOTPRINT(Langostin)
+        OVERWORLD(
+            sPicTable_Langostin,
+            SIZE_32x32,
+            SHADOW_SIZE_S,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Langostin,
+            gShinyOverworldPalette_Langostin
+        )
+        .levelUpLearnset = sLangostinLevelUpLearnset,
+        .teachableLearnset = sLangostinTeachableLearnset,
+        .evolutions = EVOLUTION({EVO_LEVEL, 20, SPECIES_MANTIPUNCH}),
+    },
+
+    // Segunda de tres fases.
+    [SPECIES_MANTIPUNCH] =
+    {
+        .baseHP        = 65,
+        .baseAttack    = 100,
+        .baseDefense   = 80,
+        .baseSpeed     = 65,
+        .baseSpAttack  = 45,
+        .baseSpDefense = 55,
+        .types = MON_TYPES(TYPE_WATER, TYPE_FIGHTING),
+        .catchRate = 90,
+        .expYield = 144,
+        .evYield_Attack = 2,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 15,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_3),
+        .abilities = { ABILITY_IRON_FIST, ABILITY_SHELL_ARMOR, ABILITY_COMPOUND_EYES },
+        .bodyColor = BODY_COLOR_BLUE,
+        .speciesName = _("Mantipunch"),
+        .cryId = CRY_MANTIPUNCH,
+        .natDexNum = NATIONAL_DEX_MANTIPUNCH,
+        .categoryName = _("Boxeador"),
+        .height = 8,
+        .weight = 240,
+        .description = COMPOUND_STRING(
+            "Golpea tan rápido que el agua hierve\n"
+            "alrededor de sus mazas. Practica contra\n"
+            "las rocas del fondo hasta partirlas\n"
+            "por la mitad."),
+        .pokemonScale = 356,
+        .pokemonOffset = 10,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Mantipunch,
+        .frontPicSize = MON_COORDS_SIZE(64, 56),
+        .frontPicYOffset = 8,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 12),
+            ANIMCMD_FRAME(0, 12),
+            ANIMCMD_FRAME(1, 12),
+            ANIMCMD_FRAME(0, 12),
+            ANIMCMD_FRAME(1, 12),
+            ANIMCMD_FRAME(0, 12),
+        ),
+        .frontAnimId = ANIM_V_STRETCH,
+        .backPic = gMonBackPic_Mantipunch,
+        .backPicSize = MON_COORDS_SIZE(64, 48),
+        .backPicYOffset = 8,
+        .backAnimId = BACK_ANIM_CONCAVE_ARC_SMALL,
+        .palette = gMonPalette_Mantipunch,
+        .shinyPalette = gMonShinyPalette_Mantipunch,
+        .iconSprite = gMonIcon_Mantipunch,
+        .iconPalIndex = 3,
+        SHADOW(0, 2, SHADOW_SIZE_M)
+        FOOTPRINT(Mantipunch)
+        OVERWORLD(
+            sPicTable_Mantipunch,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Mantipunch,
+            gShinyOverworldPalette_Mantipunch
+        )
+        .levelUpLearnset = sMantipunchLevelUpLearnset,
+        .teachableLearnset = sMantipunchTeachableLearnset,
+        .evolutions = EVOLUTION({EVO_LEVEL, 38, SPECIES_MANTISUPLEX}),
+    },
+
+    // Tercera de tres fases.
+    [SPECIES_MANTISUPLEX] =
+    {
+        .baseHP        = 85,
+        .baseAttack    = 130,
+        .baseDefense   = 105,
+        .baseSpeed     = 80,
+        .baseSpAttack  = 50,
+        .baseSpDefense = 65,
+        .types = MON_TYPES(TYPE_WATER, TYPE_FIGHTING),
+        .catchRate = 45,
+        .expYield = 240,
+        .evYield_Attack = 3,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 15,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_WATER_3),
+        .abilities = { ABILITY_IRON_FIST, ABILITY_SHELL_ARMOR, ABILITY_COMPOUND_EYES },
+        .bodyColor = BODY_COLOR_BLUE,
+        .speciesName = _("Mantisuplex"),
+        .cryId = CRY_MANTISUPLEX,
+        .natDexNum = NATIONAL_DEX_MANTISUPLEX,
+        .categoryName = _("Luchador"),
+        .height = 15,
+        .weight = 780,
+        .description = COMPOUND_STRING(
+            "Agarra al rival con las pinzas y lo lanza\n"
+            "de espaldas contra el fondo del mar.\n"
+            "Antes de luchar abre la cola en abanico\n"
+            "para dar una última oportunidad."),
+        .pokemonScale = 290,
+        .pokemonOffset = 5,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Mantisuplex,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 4,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 12),
+            ANIMCMD_FRAME(0, 12),
+            ANIMCMD_FRAME(1, 12),
+            ANIMCMD_FRAME(0, 12),
+            ANIMCMD_FRAME(1, 12),
+            ANIMCMD_FRAME(0, 12),
+        ),
+        .frontAnimId = ANIM_V_STRETCH,
+        .backPic = gMonBackPic_Mantisuplex,
+        .backPicSize = MON_COORDS_SIZE(64, 56),
+        .backPicYOffset = 8,
+        .backAnimId = BACK_ANIM_CONCAVE_ARC_SMALL,
+        .palette = gMonPalette_Mantisuplex,
+        .shinyPalette = gMonShinyPalette_Mantisuplex,
+        .iconSprite = gMonIcon_Mantisuplex,
+        .iconPalIndex = 3,
+        SHADOW(0, 2, SHADOW_SIZE_M)
+        FOOTPRINT(Mantisuplex)
+        OVERWORLD(
+            sPicTable_Mantisuplex,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Mantisuplex,
+            gShinyOverworldPalette_Mantisuplex
+        )
+        .levelUpLearnset = sMantisuplexLevelUpLearnset,
+        .teachableLearnset = sMantisuplexTeachableLearnset,
+    },

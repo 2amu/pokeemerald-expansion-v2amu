@@ -2861,9 +2861,9 @@
                 "species": "SPECIES_MAGIKARP"
               },
               {
-                "min_level": 5,
-                "max_level": 10,
-                "species": "SPECIES_TENTACOOL"
+                "min_level": 8,
+                "max_level": 12,
+                "species": "SPECIES_LANGOSTIN"
               },
               {
                 "min_level": 10,
@@ -2891,9 +2891,9 @@
                 "species": "SPECIES_WAILMER"
               },
               {
-                "min_level": 20,
-                "max_level": 25,
-                "species": "SPECIES_WAILMER"
+                "min_level": 30,
+                "max_level": 35,
+                "species": "SPECIES_MANTIPUNCH"
               },
               {
                 "min_level": 35,

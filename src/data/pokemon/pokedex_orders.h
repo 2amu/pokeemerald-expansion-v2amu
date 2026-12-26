@@ -489,6 +489,7 @@ const enum NationalDexOrder gPokedexOrder_Alphabetical[] =
     NATIONAL_DEX_LAIRON,
     NATIONAL_DEX_LAMPENT,
     NATIONAL_DEX_LANDORUS,
+    NATIONAL_DEX_LANGOSTIN,
     NATIONAL_DEX_LANTURN,
     NATIONAL_DEX_LAPRAS,
     NATIONAL_DEX_LARVESTA,
@@ -548,6 +549,8 @@ const enum NationalDexOrder gPokedexOrder_Alphabetical[] =
     NATIONAL_DEX_MANECTRIC,
     NATIONAL_DEX_MANKEY,
     NATIONAL_DEX_MANTINE,
+    NATIONAL_DEX_MANTIPUNCH,
+    NATIONAL_DEX_MANTISUPLEX,
     NATIONAL_DEX_MANTYKE,
     NATIONAL_DEX_MARACTUS,
     NATIONAL_DEX_MAREANIE,
@@ -1246,6 +1249,7 @@ const enum NationalDexOrder gPokedexOrder_Weight[] =
     //NATIONAL_DEX_ORICORIO_SENSU,
     NATIONAL_DEX_HATENNA,
     // 7.7 lbs / 3.5 kg
+    NATIONAL_DEX_LANGOSTIN,
     NATIONAL_DEX_RATTATA,
     NATIONAL_DEX_ESPURR,
     NATIONAL_DEX_SWIRLIX,
@@ -1841,6 +1845,7 @@ const enum NationalDexOrder gPokedexOrder_Weight[] =
     // 52.5 lbs / 23.8 kg
     NATIONAL_DEX_LILEEP,
     // 52.9 lbs / 24.0 kg
+    NATIONAL_DEX_MANTIPUNCH,
     //NATIONAL_DEX_PONYTA_GALARIAN,
     NATIONAL_DEX_SLAKOTH,
     NATIONAL_DEX_NUMEL,
@@ -2401,6 +2406,7 @@ const enum NationalDexOrder gPokedexOrder_Weight[] =
     // 170.6 lbs / 77.4 kg
     NATIONAL_DEX_CACTURNE,
     // 172.0 lbs / 78.0 kg
+    NATIONAL_DEX_MANTISUPLEX,
     NATIONAL_DEX_CARKOL,
     // 172.4 lbs / 78.2 kg
     NATIONAL_DEX_KOMMO_O,
@@ -2998,6 +3004,7 @@ const enum NationalDexOrder gPokedexOrder_Height[] =
     NATIONAL_DEX_SINISTCHA,
     NATIONAL_DEX_TERAPAGOS,//_NORMAL
     // 1'00" / 0.3m
+    NATIONAL_DEX_LANGOSTIN,
     NATIONAL_DEX_BOWIE,
     NATIONAL_DEX_CATERPIE,
     NATIONAL_DEX_WEEDLE,
@@ -3443,6 +3450,7 @@ const enum NationalDexOrder gPokedexOrder_Height[] =
     NATIONAL_DEX_TINKATON,
     NATIONAL_DEX_GLIMMET,
     // 2'07" / 0.8m
+    NATIONAL_DEX_MANTIPUNCH,
     NATIONAL_DEX_RAICHU,
     NATIONAL_DEX_NIDORINA,
     NATIONAL_DEX_ZUBAT,
@@ -3850,6 +3858,7 @@ const enum NationalDexOrder gPokedexOrder_Height[] =
     NATIONAL_DEX_IRON_VALIANT,
     NATIONAL_DEX_FEZANDIPITI,
     // 4'11" / 1.5m
+    NATIONAL_DEX_MANTISUPLEX,
     NATIONAL_DEX_PIDGEOT,
     NATIONAL_DEX_VENOMOTH,
     NATIONAL_DEX_ALAKAZAM,

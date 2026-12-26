@@ -2555,6 +2555,9 @@ gCryTable::
 	cry Cry_Bowie
 	cry Cry_Pancho
 	cry Cry_Chiwawu
+	cry Cry_Langostin
+	cry Cry_Mantipunch
+	cry Cry_Mantisuplex
 .endif @ P_CRIES_ENABLED
 
 	.align 2
@@ -5114,4 +5117,7 @@ gCryTable_Reverse::
 	cry_reverse Cry_Bowie
 	cry_reverse Cry_Pancho
 	cry_reverse Cry_Chiwawu
+	cry_reverse Cry_Langostin
+	cry_reverse Cry_Mantipunch
+	cry_reverse Cry_Mantisuplex
 .endif @ P_CRIES_ENABLED

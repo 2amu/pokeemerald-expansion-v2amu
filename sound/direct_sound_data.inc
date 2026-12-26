@@ -8756,6 +8756,24 @@ Cry_Chiwawu::
 .if TESTING == FALSE
 	.incbin "sound/direct_sound_samples/cries/chiwawu.bin"
 .endif
+
+	.align 2
+Cry_Langostin::
+.if TESTING == FALSE
+	.incbin "sound/direct_sound_samples/cries/langostin.bin"
+.endif
+
+	.align 2
+Cry_Mantipunch::
+.if TESTING == FALSE
+	.incbin "sound/direct_sound_samples/cries/mantipunch.bin"
+.endif
+
+	.align 2
+Cry_Mantisuplex::
+.if TESTING == FALSE
+	.incbin "sound/direct_sound_samples/cries/mantisuplex.bin"
+.endif
 .endif @ P_CRIES_ENABLED
 
 .if TESTING == TRUE
