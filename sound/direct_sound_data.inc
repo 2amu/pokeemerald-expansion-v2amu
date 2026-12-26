@@ -8774,6 +8774,12 @@ Cry_Mantisuplex::
 .if TESTING == FALSE
 	.incbin "sound/direct_sound_samples/cries/mantisuplex.bin"
 .endif
+
+	.align 2
+Cry_Reypinpon::
+.if TESTING == FALSE
+	.incbin "sound/direct_sound_samples/cries/reypinpon.bin"
+.endif
 .endif @ P_CRIES_ENABLED
 
 .if TESTING == TRUE

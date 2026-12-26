@@ -27785,6 +27785,20 @@ const u32 gObjectEventPic_Substitute[] = INCGFX_COMP("graphics/pokemon/question_
 #endif
 #endif //P_FOOTPRINTS
 
+    const u32 gMonFrontPic_Reypinpon[] = INCGFX_U32("graphics/pokemon/reypinpon/anim_front.png", ".4bpp.smol");
+    const u16 gMonPalette_Reypinpon[] = INCGFX_U16("graphics/pokemon/reypinpon/normal.pal", ".gbapal");
+    const u32 gMonBackPic_Reypinpon[] = INCGFX_U32("graphics/pokemon/reypinpon/back.png", ".4bpp.smol");
+    const u16 gMonShinyPalette_Reypinpon[] = INCGFX_U16("graphics/pokemon/reypinpon/shiny.pal", ".gbapal");
+    const u8 gMonIcon_Reypinpon[] = INCGFX_U8("graphics/pokemon/reypinpon/icon.png", ".4bpp.rlfast");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Reypinpon[] = INCGFX_U8("graphics/pokemon/reypinpon/footprint.png", ".1bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Reypinpon[] = INCGFX_COMP("graphics/pokemon/reypinpon/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+    const u16 gOverworldPalette_Reypinpon[] = INCGFX_U16("graphics/pokemon/reypinpon/overworld_normal.pal", ".gbapal");
+    const u16 gShinyOverworldPalette_Reypinpon[] = INCGFX_U16("graphics/pokemon/reypinpon/overworld_shiny.pal", ".gbapal");
+#endif
+#endif //P_FOOTPRINTS
+
     const u32 gMonFrontPic_Egg[] = INCGFX_U32("graphics/pokemon/egg/anim_front.png", ".4bpp.smol");
     const u16 gMonPalette_Egg[] = INCGFX_U16("graphics/pokemon/egg/normal.pal", ".gbapal");
     const u8 gMonIcon_Egg[] = INCGFX_U8("graphics/pokemon/egg/icon.png", ".4bpp.rlfast");

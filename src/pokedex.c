@@ -35,6 +35,9 @@
 #include "config/pokedex_plus_hgss.h"
 
 EWRAM_DATA struct PokedexView *sPokedexView = NULL;
+static EWRAM_DATA const u8 *sDescription = NULL; // Full text; pages are separated by \p
+static EWRAM_DATA const u8 *sDescriptionPage = NULL; // Start of the page on screen
+static EWRAM_DATA u8 sDescriptionTimer = 0;
 static EWRAM_DATA u16 sLastSelectedPokemon = 0;
 static EWRAM_DATA u8 sPokeBallRotation = 0;
 EWRAM_DATA struct PokedexListItem *sPokedexListItem = NULL;
@@ -124,6 +127,8 @@ static void Task_DisplayCaughtMonDexPage(u8);
 static void Task_ExitCaughtMonPage(u8);
 static void SpriteCB_SlideCaughtMonToCenter(struct Sprite *sprite);
 static void PrintMonInfo(u32 num, u32, u32 owned, u32 newEntry);
+static void PrintDescriptionPage(void);
+static void UpdateDescriptionPage(void);
 static u32 GetMeasurementTextPositions(u32 textElement);
 static void PrintUnknownMonMeasurements(void);
 static u8* GetUnknownMonHeightString(void);
@@ -3309,6 +3314,7 @@ void Task_LoadInfoScreen(u8 taskId)
         }
         break;
     case 9:
+        UpdateDescriptionPage();
         if (!IsCryPlayingOrClearCrySongs())
             gMain.state++;
         break;
@@ -3418,6 +3424,8 @@ void Task_HandleInfoScreenInput(u8 taskId)
         PlaySE(SE_DEX_PAGE);
         return;
     }
+
+    UpdateDescriptionPage();
 }
 
 void Task_SwitchScreensFromInfoScreen(u8 taskId)
@@ -4082,6 +4090,7 @@ static void Task_DisplayCaughtMonDexPage(u8 taskId)
 
 void Task_HandleCaughtMonPageInput(u8 taskId)
 {
+    UpdateDescriptionPage();
     if (JOY_NEW(A_BUTTON | B_BUTTON))
     {
         BeginNormalPaletteFade(PALETTES_BG, 0, 0, 16, RGB_BLACK);
@@ -4196,8 +4205,57 @@ static void PrintMonInfo(u32 num, u32 value, u32 owned, u32 newEntry)
         description = GetSpeciesPokedexDescription(species);
     else
         description = sExpandedPlaceholder_PokedexDescription;
-    PrintInfoScreenText(description, GetStringCenterAlignXOffset(FONT_NORMAL, description, DISPLAY_WIDTH), 95);
+    sDescription = sDescriptionPage = description;
+    sDescriptionTimer = 0;
+    PrintDescriptionPage();
 }
+
+#define DESCRIPTION_Y           95
+#define DESCRIPTION_PAGE_FRAMES 150
+
+static const u8 *GetDescriptionPageEnd(void)
+{
+    const u8 *end = sDescriptionPage;
+
+    while (*end != EOS && *end != CHAR_PROMPT_CLEAR)
+        end++;
+    return end;
+}
+
+static void PrintDescriptionPage(void)
+{
+    u8 page[0x100];
+    u32 length = min(GetDescriptionPageEnd() - sDescriptionPage, (s32)sizeof(page) - 1);
+
+    memcpy(page, sDescriptionPage, length);
+    page[length] = EOS;
+    PrintInfoScreenText(page, GetStringCenterAlignXOffset(FONT_NORMAL, page, DISPLAY_WIDTH), DESCRIPTION_Y);
+}
+
+// Descriptions with more than one page turn by themselves and start over after the last one.
+static void UpdateDescriptionPage(void)
+{
+    const u8 *end;
+
+    if (POKEDEX_PLUS_HGSS || ++sDescriptionTimer < DESCRIPTION_PAGE_FRAMES)
+        return;
+
+    sDescriptionTimer = 0;
+    end = GetDescriptionPageEnd();
+    if (*end == CHAR_PROMPT_CLEAR)
+        sDescriptionPage = end + 1;
+    else if (sDescriptionPage != sDescription)
+        sDescriptionPage = sDescription;
+    else
+        return; // Only one page
+
+    FillWindowPixelRect(WIN_INFO, PIXEL_FILL(0), 0, DESCRIPTION_Y, DISPLAY_WIDTH, DISPLAY_HEIGHT - DESCRIPTION_Y);
+    PrintDescriptionPage();
+    CopyWindowToVram(WIN_INFO, COPYWIN_GFX);
+}
+
+#undef DESCRIPTION_Y
+#undef DESCRIPTION_PAGE_FRAMES
 
 void PrintMonMeasurements(enum Species species, u32 owned)
 {

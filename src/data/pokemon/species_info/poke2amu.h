@@ -496,3 +496,92 @@
         .levelUpLearnset = sMantisuplexLevelUpLearnset,
         .teachableLearnset = sMantisuplexTeachableLearnset,
     },
+
+    // Sin evolución.
+    [SPECIES_REYPINPON] =
+    {
+        .baseHP        = 95,
+        .baseAttack    = 55,
+        .baseDefense   = 130,
+        .baseSpeed     = 35,
+        .baseSpAttack  = 55,
+        .baseSpDefense = 90,
+        .types = MON_TYPES(TYPE_ROCK),
+        .catchRate = 90,
+        .expYield = 161,
+        .evYield_Defense = 2,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 20,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_HUMAN_LIKE),
+        .abilities = { ABILITY_THICK_FAT, ABILITY_STURDY, ABILITY_STAMINA },
+        .bodyColor = BODY_COLOR_BROWN,
+        .speciesName = _("Reypinpon"),
+        .cryId = CRY_REYPINPON,
+        .natDexNum = NATIONAL_DEX_REYPINPON,
+        .categoryName = _("Sumo Real"),
+        .height = 15,
+        .weight = 1480,
+        // Más de 4 líneas: la Pokédex va pasando las páginas (separadas por \p).
+        .description = COMPOUND_STRING(
+            "Johan Fred Candia Lobera Pantera Nevera\n"
+            "Quimera Calavera Faltriquera Albufera\n"
+            "Churriguera Almadrabera Faramallera\n"
+            "Camandulera Zaragatera Zarrapastrera\p"
+            "Pordiosera Plañidera Barquillera\n"
+            "Alabardera Quincallera Balandrera\n"
+            "Chacarera Gazmoñera Patrañera\n"
+            "Carantoñera Ventolera Madriguera\p"
+            "Borrachera Escupidera Ratonera Castañera\n"
+            "Remolachera Berenjenera Esparraguera\n"
+            "Alcachofera Limonera Membrillera\n"
+            "Madroñera Morera Higuera Chumbera\p"
+            "Escombrera Carbonera Polvorera\n"
+            "Cartuchera Mosquitera Cordelera\n"
+            "Tramoyera Titiritera Panderetera\n"
+            "Castañuelera Cacharrera Chatarrera\p"
+            "Cachiporrera Alcahuetera Parrandera\n"
+            "Bandolera Contrabandera Lagartera\n"
+            "Salamandrera Hormiguera Gallinera\n"
+            "Destiladera Desatascadera Traicionera\p"
+            "Pistolera Entelequia Almenaera Berenguera\n"
+            "Zalamera Embustera Trapacera Fullera\n"
+            "Jaranera Pendenciera Taumaturga\n"
+            "Hechicera Sortijera Regañera Zahoríera"),
+        .pokemonScale = 290,
+        .pokemonOffset = 5,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Reypinpon,
+        .frontPicSize = MON_COORDS_SIZE(48, 64),
+        .frontPicYOffset = 0,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(1, 27),
+            ANIMCMD_FRAME(0, 27),
+            ANIMCMD_FRAME(1, 27),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_V_SHAKE,
+        .backPic = gMonBackPic_Reypinpon,
+        .backPicSize = MON_COORDS_SIZE(40, 56),
+        .backPicYOffset = 8,
+        .backAnimId = BACK_ANIM_V_SHAKE_LOW,
+        .palette = gMonPalette_Reypinpon,
+        .shinyPalette = gMonShinyPalette_Reypinpon,
+        .iconSprite = gMonIcon_Reypinpon,
+        .iconPalIndex = 5,
+        SHADOW(0, 2, SHADOW_SIZE_L)
+        FOOTPRINT(Reypinpon)
+        OVERWORLD(
+            sPicTable_Reypinpon,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Reypinpon,
+            gShinyOverworldPalette_Reypinpon
+        )
+        .levelUpLearnset = sReypinponLevelUpLearnset,
+        .teachableLearnset = sReypinponTeachableLearnset,
+    },

@@ -466,6 +466,10 @@ void PlayCryInternal(enum Species species, s8 pan, s8 volume, u8 priority, u8 mo
         break;
     }
 
+    // Reypinpon's cry lasts 6 seconds; don't cut it when it's played whole.
+    if (species == SPECIES_REYPINPON && (mode == CRY_MODE_NORMAL || mode == CRY_MODE_ENCOUNTER || mode == CRY_MODE_WEAK))
+        length = 420;
+
     SetPokemonCryVolume(volume);
     SetPokemonCryPanpot(pan);
     SetPokemonCryPitch(pitch);
