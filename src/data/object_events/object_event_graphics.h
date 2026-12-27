@@ -466,6 +466,9 @@ const u32 gObjectEventPic_ApricornTree[] = INCGFX_U32("graphics/object_events/pi
 
 const u32 gFieldEffectObjectPic_ShinySparkle[] = INCGFX_U32("graphics/field_effects/pics/shiny_sparkle.png", ".4bpp", "-mwidth 2 -mheight 4");
 
+const u32 gObjectEventPic_Fufi[] = INCGFX_U32("graphics/object_events/pics/people/fufi.png", ".4bpp", "-mwidth 2 -mheight 4");
+const u16 gObjectEventPal_Fufi[] = INCGFX_U16("graphics/object_events/pics/people/fufi.png", ".gbapal");
+
 #if IS_FRLG
 
 const u16 gObjectEventPic_RedNormal[] = INCGFX_U16("graphics/object_events/pics/people/red/red_normal.png", ".4bpp", "-mwidth 2 -mheight 4");

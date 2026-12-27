@@ -20,5 +20,5 @@ Chihuahua de tipo Normal. Primera fase de una línea de tres. Concepto de Samu e
 - Aparece en la Ruta 101 (20 %, nivel 2), en lugar de una de las entradas de Wurmple.
 
 ## Pendiente
-- Fases 2 y 3, aparcadas por decisión de Samu (2026-12-11): diseño, nombre y nivel de evolución. Hasta entonces Bowie no evoluciona.
-- Movimientos por MT y tutor, grito propio (usa el de Poochyena).
+- Hecho: probado en mGBA por Samu (2026-12-27).
+- Hecho: fases 2 y 3 (Pancho y Chiwawú), movimientos por MT (2026-12-23) y grito propio, aprobado por Samu.

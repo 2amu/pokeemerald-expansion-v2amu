@@ -57,7 +57,7 @@
         .shinyPalette = gMonShinyPalette_Pirolamar,
         .iconSprite = gMonIcon_Pirolamar,
         .iconPalIndex = 0,
-        SHADOW(1, 5, SHADOW_SIZE_M)
+        SHADOW(-1, 11, SHADOW_SIZE_L)
         FOOTPRINT(Pirolamar)
         OVERWORLD(
             sPicTable_Pirolamar,
@@ -198,7 +198,7 @@
         .shinyPalette = gMonShinyPalette_Pancho,
         .iconSprite = gMonIcon_Pancho,
         .iconPalIndex = 5,
-        SHADOW(0, 2, SHADOW_SIZE_S)
+        SHADOW(0, 11, SHADOW_SIZE_M)
         FOOTPRINT(Pancho)
         OVERWORLD(
             sPicTable_Pancho,
@@ -270,7 +270,7 @@
         .shinyPalette = gMonShinyPalette_Chiwawu,
         .iconSprite = gMonIcon_Chiwawu,
         .iconPalIndex = 3,
-        SHADOW(0, 2, SHADOW_SIZE_M)
+        SHADOW(0, 10, SHADOW_SIZE_L)
         FOOTPRINT(Chiwawu)
         OVERWORLD(
             sPicTable_Chiwawu,
@@ -411,7 +411,7 @@
         .shinyPalette = gMonShinyPalette_Mantipunch,
         .iconSprite = gMonIcon_Mantipunch,
         .iconPalIndex = 3,
-        SHADOW(0, 2, SHADOW_SIZE_M)
+        SHADOW(2, 5, SHADOW_SIZE_L)
         FOOTPRINT(Mantipunch)
         OVERWORLD(
             sPicTable_Mantipunch,
@@ -482,7 +482,7 @@
         .shinyPalette = gMonShinyPalette_Mantisuplex,
         .iconSprite = gMonIcon_Mantisuplex,
         .iconPalIndex = 3,
-        SHADOW(0, 2, SHADOW_SIZE_M)
+        SHADOW(0, 9, SHADOW_SIZE_L)
         FOOTPRINT(Mantisuplex)
         OVERWORLD(
             sPicTable_Mantisuplex,
@@ -571,7 +571,7 @@
         .shinyPalette = gMonShinyPalette_Reypinpon,
         .iconSprite = gMonIcon_Reypinpon,
         .iconPalIndex = 5,
-        SHADOW(0, 2, SHADOW_SIZE_L)
+        SHADOW(-1, 12, SHADOW_SIZE_L)
         FOOTPRINT(Reypinpon)
         OVERWORLD(
             sPicTable_Reypinpon,

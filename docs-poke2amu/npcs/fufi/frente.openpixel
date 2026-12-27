@@ -1,0 +1,48 @@
+{
+  "cels" : [
+    {
+      "data" : "tZaLkoMgDEXJ1ojWLv7\/324SgoZalej2tqM447kJ4SEhfEewyj6ERsHPKjAPrQYwGJmHZv5hZB7aeUpWiIH54aHt9gI8HtLhIcfXdjNe9QDc6bPgg4JDcJefVMSVVnDoO3x7LxZ+Mi3oSW0GH\/m+j\/RrMvjAAyBGbOdXi2wDgQwQ2+NDhfv5N7n4nMCiC\/x2+gqOjSMI45uYjw5+qHWfp+njqP+w4TN+wi\/VImKsecSc\/wGfV4hI6\/d8PvUCoxgc4spGY2AG4IwHqm3uY4zCm+zFQCbADl\/KGzE7INT9Z4uBHPZwrHCOY3ja\/enP2tl\/AN8Fa9jR8uGYhxofZSxHZo94npn8o95pkTS6jshQtBs+87GcF8rriF3sVrtdvijJGcHgEn4x2MPnlNI803VO8goseMcSA9kCdvjEfGKXpAbUBcElPhmcrJoSn27lRSCo0w6cGYDGTiZJ3u07GUvi41kCPxUbJHzEzHMescfDBDbFkY+N4RGb9p1Fslp1NfTScPF5GpbVxPfo4UFRc42OBApOmTOpm0q7wX1ePxXK8xJwjQDAS08rxOcG\/LoK+MK8IpkXvbw8Vjz6+VpOHv6bB7jAGxsvv1b+Ag+VFL\/MF4Vm0ctThU4+Xgym9QjoxXMPzNnTi29LEPy6BbfoDw==",
+      "encoding" : "zlib-base64",
+      "frame" : 0,
+      "layer" : 0
+    }
+  ],
+  "format" : "openpixel",
+  "frames" : [
+    {
+      "duration" : 100
+    }
+  ],
+  "layers" : [
+    {
+      "locked" : false,
+      "name" : "Layer 1",
+      "visible" : true
+    }
+  ],
+  "name" : "fufi front",
+  "palette" : [
+    "transparent",
+    "#101018",
+    "#f8f8f8",
+    "#d0d0d8",
+    "#703820",
+    "#f8d0a8",
+    "#e0a880",
+    "#a87050",
+    "#a0a0a8",
+    "#787880",
+    "#505060",
+    "#303040",
+    "#b8a090",
+    "#907868",
+    "#b8e098",
+    "#609858"
+  ],
+  "size" : [
+    64,
+    64,
+    1
+  ],
+  "version" : 1
+}

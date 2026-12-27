@@ -35,7 +35,7 @@
 - [x] Espalda rehecha con la referencia de Samu y shiny rosado → en la ROM; la animación del frontal queda aprobada.
 - [x] Espalda y shiny rosado → aceptados por Samu de momento.
 - [x] Datos de Bowie → aprobados por Samu los propuestos.
-- [ ] Probar Bowie en mGBA (Samu).
+- [x] Probar Bowie en mGBA → probado por Samu (2026-12-27).
 
 ## Sesión 2026-12-11: ajustes y pendientes
 - [x] Pirolamar: stats a 450, MT y MO, Lanzarrocas por nivel.
@@ -55,12 +55,12 @@
 - [x] Shiny y seguidor → seguidor aprobado de momento; si cambia el de Bowie, rehacer el de Pancho.
 - [x] Icono (retocado por Samu en OpenPixel; usa la paleta de iconos 5, orejas algo más oscuras que Bowie; pendiente decidir si se cambia ese color en la paleta 5).
 - [x] Pancho integrado en el juego con datos provisionales (Normal, evoluciona de Bowie al nivel 16, habilidad Intimidación, 305 de total de estadísticas). Compila; falta probarlo en mGBA.
-- [ ] Huella propia de Pancho (de momento usa la de Bowie).
-- [ ] Gritos de Bowie, Pancho y Chiwawú, hechos con el ladrido que pasó Samu (`docs-poke2amu/fakemon/gritos/`); en la ROM, pendientes de que Samu los escuche.
-- [ ] Datos definitivos de Pancho (habilidades, ataques). Estadísticas: 390 (60/85/55/45/60/85, PS/At/Def/At.esp/Def.esp/Vel), decidido por Samu (2026-12-23); evoluciona a Chiwawú al 37; Bowie evoluciona a Pancho al 18 (Samu, 2026-12-23).
+- [x] Huella de Pancho → se queda la de Bowie (Samu, 2026-12-27).
+- [x] Gritos de Bowie, Pancho y Chiwawú, hechos con el ladrido que pasó Samu (`docs-poke2amu/fakemon/gritos/`); en la ROM; aprobados por Samu.
+- [x] Datos definitivos de Pancho → se quedan las habilidades y los ataques que tiene (2026-12-27). Estadísticas: 390 (60/85/55/45/60/85, PS/At/Def/At.esp/Def.esp/Vel), decidido por Samu (2026-12-23); evoluciona a Chiwawú al 37; Bowie evoluciona a Pancho al 18 (Samu, 2026-12-23).
 - [x] MT y MO de Bowie y Pancho (y Rugido, Ladrón, Demolición y Cola Férrea para Chiwawú) → `poke2amu_learnsets.h`; listas aprobadas por Samu (2026-12-23).
 - [x] Ataques de lucha → Doble patada (Bowie al 15, Pancho de inicio) y Demolición (Pancho al 28); pedido por Samu (2026-12-23).
-- [ ] Probar Pancho en mGBA (Samu).
+- [x] Probar Pancho en mGBA → probado por Samu (2026-12-27).
 - [x] Shiny a 1 de cada 2700 (`SHINY_ODDS` 24).
 
 ## Sesión 2026-12-13: Chiwawú (fase 3 de Bowie)
@@ -68,7 +68,7 @@
 - [x] Espalda de Chiwawú → retocada por Samu en OpenPixel y aprobada de momento (2026-12-23).
 - [x] Segundo fotograma, shiny, icono, huella y seguidor de Chiwawú → `docs-poke2amu/fakemon/chiwawu/sprites/`; seguidor aprobado y shiny granate (Samu, 2026-12-23); icono azul.
 - [x] Datos e integración de Chiwawú → Agua; 80/115/70/100/80/105 (PS/At/Def/At.esp/Def.esp/Vel = 550), decididas por Samu; evoluciona de Pancho al 32; Hidroariete al evolucionar y Surf solo por MO; Torrente / Nado Rápido. Compila.
-- [ ] Probar Chiwawú en mGBA (Samu).
+- [x] Probar Chiwawú en mGBA → probado por Samu (2026-12-27).
 
 ## Sesión 2026-12-23: inicial y siguientes pasos
 - [x] Bowie como inicial en el hueco de Mudkip → `src/starter_choose.c`; **validado por Samu (2026-12-23)**.
@@ -103,8 +103,20 @@
 - [x] Probar Langostin, Mantipunch y Mantisuplex en mGBA (Samu, 2026-12-26).
 - [x] Cmamo y Cmamut (Piloswine y Mamoswine renombrados) en la Cueva Cardumen, evolución al 40 (2026-12-26).
 - [x] Cmamo también en la entrada y el interior de la cueva; los dos en la Pokédex de Hoenn.
-- [ ] Probar Cmamo y Cmamut en mGBA (Samu).
+- [x] Probar Cmamo y Cmamut en mGBA → probado por Samu (2026-12-27).
 - [x] Reypinpon: gráficos aprobados, datos, grito (la grabación de Samu) y texto entero en la Pokédex, integrado (2026-12-26).
 - [x] Reypinpon probado en mGBA por Samu (2026-12-27).
+
+## Sesión 2026-12-27: Fufi (NPC entrenador)
+> Rama `feat/fufi`. Ficha en `docs-poke2amu/npcs/fufi/ficha.md`.
+- [x] Sprite de combate → borrador 3, en diagonal y con el bote de proteínas (aprobado por Samu).
+- [x] Sprite del mapa → borrador 3 (aprobado por Samu).
+- [x] Integración en la Ruta 101 para probarlo, con un solo Reypinpon (nivel 2). Compila y el combate entero funciona en el emulador sin ventana.
+- [ ] Prueba de Samu en mGBA.
+- [x] Clase «STREAMER» y las tres frases (Samu).
+- [x] Sombra de Reypinpon en combate, bajada a la altura de los pies.
+- [x] Sitio: puente de la Ruta 104 norte, con Reypinpon a nivel 8 (Samu); quitado de la Ruta 101.
+- [x] Descartado (Samu): añadir los personajes nuevos del mapa al cargar una partida guardada en ese mismo mapa. Salen al cambiar de mapa.
+- [x] Sombra en combate de Pirolamar, Pancho, Chiwawú, Mantipunch y Mantisuplex, bajada a los pies y ajustada de ancho.
 
 ## Aparcado

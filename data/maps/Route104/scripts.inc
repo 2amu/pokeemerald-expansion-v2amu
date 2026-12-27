@@ -847,6 +847,11 @@ Route104_EventScript_Ivan::
 	msgbox Route104_Text_IvanPostBattle, MSGBOX_AUTOCLOSE
 	end
 
+Route104_EventScript_Fufi::
+	trainerbattle_single TRAINER_FUFI, Route104_Text_FufiIntro, Route104_Text_FufiDefeated
+	msgbox Route104_Text_FufiPostBattle, MSGBOX_AUTOCLOSE
+	end
+
 Route104_EventScript_Billy::
 	trainerbattle_single TRAINER_BILLY, Route104_Text_BillyIntro, Route104_Text_BillyDefeat
 	msgbox Route104_Text_BillyPostBattle, MSGBOX_AUTOCLOSE
@@ -1168,3 +1173,36 @@ Route104_Text_BrendanPostBattle:
 	.string "a hacer luchar a los POKéMON.\p"
 	.string "Haz como el SR. ARENQUE: es importante\n"
 	.string "entablar amistad con tus POKéMON.$"
+
+Route104_Text_FufiIntro:
+	.string "¡A entrenar con rasa!$"
+
+Route104_Text_FufiDefeated:
+	.string "El rey comió mucho pan hoy.$"
+
+Route104_Text_FufiPostBattle:
+	.string "Johan Fred Candia Lobera Pantera\n"
+	.string "Nevera Quimera Calavera Faltriquera\p"
+	.string "Albufera Churriguera Almadrabera\n"
+	.string "Faramallera Camandulera Zaragatera\p"
+	.string "Zarrapastrera Pordiosera Plañidera\n"
+	.string "Barquillera Alabardera Quincallera\p"
+	.string "Balandrera Chacarera Gazmoñera\n"
+	.string "Patrañera Carantoñera Ventolera\p"
+	.string "Madriguera Borrachera Escupidera\n"
+	.string "Ratonera Castañera Remolachera\p"
+	.string "Berenjenera Esparraguera Alcachofera\n"
+	.string "Limonera Membrillera Madroñera Morera\p"
+	.string "Higuera Chumbera Escombrera Carbonera\n"
+	.string "Polvorera Cartuchera Mosquitera\p"
+	.string "Cordelera Tramoyera Titiritera\n"
+	.string "Panderetera Castañuelera Cacharrera\p"
+	.string "Chatarrera Cachiporrera Alcahuetera\n"
+	.string "Parrandera Bandolera Contrabandera\p"
+	.string "Lagartera Salamandrera Hormiguera\n"
+	.string "Gallinera Destiladera Desatascadera\p"
+	.string "Traicionera Pistolera Entelequia\n"
+	.string "Almenaera Berenguera Zalamera\p"
+	.string "Embustera Trapacera Fullera Jaranera\n"
+	.string "Pendenciera Taumaturga Hechicera\p"
+	.string "Sortijera Regañera Zahoríera.$"
