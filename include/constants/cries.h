@@ -2561,6 +2561,7 @@ enum PokemonCry
     CRY_LANGOSTIN,
     CRY_MANTIPUNCH,
     CRY_MANTISUPLEX,
+    CRY_REYPINPON,
     CRY_COUNT,
 };
 

@@ -2558,6 +2558,7 @@ gCryTable::
 	cry Cry_Langostin
 	cry Cry_Mantipunch
 	cry Cry_Mantisuplex
+	cry Cry_Reypinpon
 .endif @ P_CRIES_ENABLED
 
 	.align 2
@@ -5120,4 +5121,5 @@ gCryTable_Reverse::
 	cry_reverse Cry_Langostin
 	cry_reverse Cry_Mantipunch
 	cry_reverse Cry_Mantisuplex
+	cry_reverse Cry_Reypinpon
 .endif @ P_CRIES_ENABLED

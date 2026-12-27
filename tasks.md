@@ -104,5 +104,7 @@
 - [x] Cmamo y Cmamut (Piloswine y Mamoswine renombrados) en la Cueva Cardumen, evolución al 40 (2026-12-26).
 - [x] Cmamo también en la entrada y el interior de la cueva; los dos en la Pokédex de Hoenn.
 - [ ] Probar Cmamo y Cmamut en mGBA (Samu).
+- [x] Reypinpon: gráficos aprobados, datos, grito (la grabación de Samu) y texto entero en la Pokédex, integrado (2026-12-26).
+- [x] Reypinpon probado en mGBA por Samu (2026-12-27).
 
 ## Aparcado
