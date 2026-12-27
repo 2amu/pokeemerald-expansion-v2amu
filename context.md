@@ -47,16 +47,19 @@
 ### Pokémon propios
 - **Acordado 2026-12-10:** se crean uno a uno siguiendo `docs-poke2amu/flujo-fakemon.md`. El primero es [Pirolamar](docs-poke2amu/fakemon/pirolamar/ficha.md) (Fuego, sin evolución); integrado y probado. Aparece en la Cueva Granito (15 %) y la Senda Ígnea (20 %).
 - **Decidido 2026-12-11:** el Pokémon seguidor está activado y el shiny sale 1 de cada 2700.
-- [Bowie](docs-poke2amu/fakemon/bowie/ficha.md) (Normal, primera de tres fases), en la Ruta 101 de momento; integrado con datos aprobados, falta probarlo; la fase 3, aparcada.
-- [Pancho](docs-poke2amu/fakemon/pancho/ficha.md) (Normal, segunda fase de Bowie, evoluciona al nivel 18): todos los gráficos hechos y aprobados; integrado con datos provisionales (2026-12-13), falta probarlo en mGBA. Huella y grito, provisionales.
-- Chiwawú (Agua, tercera fase de Bowie): frontal y espalda listos de momento (2026-12-23), en `docs-poke2amu/fakemon/chiwawu/` (`front.png`, `back.png`). Resto de gráficos listos en `sprites/` (seguidor aprobado, shiny granate, icono azul; 2026-12-23). Integrado el 2026-12-23 y compila: Agua, 550 de total, evoluciona de Pancho al 37, aprende Hidroariete al evolucionar (Surf solo por MO). Falta probarlo en mGBA.
-- [Langostin](docs-poke2amu/fakemon/langostin/ficha.md) (Agua, primera de tres fases; las fases 2 y 3 serán Agua/Lucha): todos los gráficos aprobados (2026-12-23). Sin datos y sin integrar.
-- [Mantipunch](docs-poke2amu/fakemon/mantipunch/ficha.md) (Agua/Lucha, segunda fase de Langostin): todos los gráficos aprobados, shiny grafito y cian (2026-12-24); faltan datos, grito e integración.
-- [Mantisuplex](docs-poke2amu/fakemon/mantisuplex/ficha.md) (Agua/Lucha, tercera fase de Langostin): todos los gráficos hechos, shiny grafito y cian (2026-12-24); faltan datos, grito e integración. Datos de la línea, en marcha: Mantisuplex suma 515 y la línea pelea con puñetazos rápidos, mucho ataque físico y poca defensa especial (Samu, 2026-12-26). Aprobados estadísticas, habilidades, movimientos, MT, niveles (20 y 38) y zona (Ruta 106, con caña); el detalle, en las fichas. Grito B y textos aprobados; los tres integrados (2026-12-26) y probados por Samu en mGBA.
+- [Bowie](docs-poke2amu/fakemon/bowie/ficha.md) (Normal, primera de tres fases), en la Ruta 101 de momento; integrado con datos aprobados y probado por Samu.
+- [Pancho](docs-poke2amu/fakemon/pancho/ficha.md) (Normal, segunda fase de Bowie, evoluciona al nivel 18): todos los gráficos hechos y aprobados; integrado (2026-12-13) y probado por Samu. Grito aprobado; la huella es la de Bowie y se queda así (Samu, 2026-12-27).
+- Chiwawú (Agua, tercera fase de Bowie): frontal y espalda listos de momento (2026-12-23), en `docs-poke2amu/fakemon/chiwawu/` (`front.png`, `back.png`). Resto de gráficos listos en `sprites/` (seguidor aprobado, shiny granate, icono azul; 2026-12-23). Integrado el 2026-12-23 y compila: Agua, 550 de total, evoluciona de Pancho al 37, aprende Hidroariete al evolucionar (Surf solo por MO). Probado por Samu.
+- [Langostin](docs-poke2amu/fakemon/langostin/ficha.md) (Agua, primera de tres fases; las fases 2 y 3 serán Agua/Lucha): todos los gráficos aprobados (2026-12-23); integrado y probado (2026-12-26).
+- [Mantipunch](docs-poke2amu/fakemon/mantipunch/ficha.md) (Agua/Lucha, segunda fase de Langostin): todos los gráficos aprobados, shiny grafito y cian (2026-12-24); integrado y probado (2026-12-26).
+- [Mantisuplex](docs-poke2amu/fakemon/mantisuplex/ficha.md) (Agua/Lucha, tercera fase de Langostin): todos los gráficos hechos, shiny grafito y cian (2026-12-24). Mantisuplex suma 515 y la línea pelea con puñetazos rápidos, mucho ataque físico y poca defensa especial (Samu, 2026-12-26). Aprobados estadísticas, habilidades, movimientos, MT, niveles (20 y 38) y zona (Ruta 106, con caña); el detalle, en las fichas. Grito B y textos aprobados; los tres integrados (2026-12-26) y probados por Samu en mGBA.
 
 - **Acordado 2026-12-23:** Bowie es inicial, en el hueco de Mudkip (el rival actúa como si hubieras elegido Mudkip).
 - **Acordado 2026-12-26:** Piloswine se llama **Cmamo** y Mamoswine **Cmamut** (mismos gráficos y datos). Cmamo sale en la sala de hielo de la Cueva Cardumen (20 %, niveles 30 y 32) y evoluciona al nivel 40. Swinub no cambia y solo se consigue criando. También sale en la sala de entrada y en la interior (10 %, nivel 30). Los dos están en la Pokédex de Hoenn.
-- [Reypinpon](docs-poke2amu/fakemon/reypinpon/ficha.md) (sin evolución): tipo Roca, 460 de total, en el Desfiladero (15 %, niveles 20 y 22). Integrado en la rama `feat/rey-pan` y probado por Samu (2026-12-27).
+- [Reypinpon](docs-poke2amu/fakemon/reypinpon/ficha.md) (sin evolución): tipo Roca, 460 de total, en el Desfiladero (15 %, niveles 20 y 22). Integrado y probado por Samu; ya está en `poke2amu` (2026-12-27).
+
+### NPC propios
+- [Fufi](docs-poke2amu/npcs/fufi/ficha.md): entrenador que te para y te obliga a combatir. Sprites aprobados (2026-12-27). Está en el puente de la Ruta 104 norte, antes del primer gimnasio, con un solo Reypinpon a nivel 8; clase «STREAMER» y frases de Samu.
 
 ### Gráficos
 - Pirolamar: sprites dibujados con Claude y OpenPixel a partir de un concepto de Samu, aprobados el 2026-12-10.

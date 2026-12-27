@@ -17,9 +17,9 @@ Segunda fase de Bowie (chihuahua de tipo Normal), con chaleco de camuflaje y un 
 - Integración (2026-12-13): especie `SPECIES_PANCHO` con datos provisionales, gráficos en `graphics/pokemon/pancho/`. Bowie evoluciona a Pancho en el nivel 16.
 
 ## Pendiente
-- Huella propia (usa la de Bowie) y grito propio (usa el de Poochyena).
+- Hecho: la huella se queda la de Bowie, el grito propio está aprobado y los datos se quedan como están (Samu, 2026-12-27).
 - Quizá retocar a mano la cara de perfil de la espalda (píxeles oscuros sueltos), si Samu quiere.
-- Datos definitivos y probar en mGBA.
+- Hecho: probado en mGBA por Samu (2026-12-27).
 
 ## Retoque de la espalda (2026-12-23)
 Quitado un bloque claro entre la cola y el chaleco, que Samu vio en el juego. Copia anterior en `back_antes_hueco.png`.

@@ -333,6 +333,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_TownMap;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Pokedex;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_CuttableTreeFrlg;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BreakableRockFrlg;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Fufi;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_PushableBoulderFrlg;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_FossilFrlg;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Ruby;
@@ -645,6 +646,8 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_OW_MON] =                   &gObjectEventGraphicsInfo_Follower,
     [OBJ_EVENT_GFX_LIGHT_SPRITE] =             &gObjectEventGraphicsInfo_BallLight,
     [OBJ_EVENT_GFX_APRICORN_TREE] =            &gObjectEventGraphicsInfo_ApricornTree,
+    [OBJ_EVENT_GFX_FUFI] =                     &gObjectEventGraphicsInfo_Fufi,
+
 #if IS_FRLG
     [OBJ_EVENT_GFX_RED_NORMAL] =               &gObjectEventGraphicsInfo_RedNormal,
     [OBJ_EVENT_GFX_RED_BIKE] =                 &gObjectEventGraphicsInfo_RedBike,

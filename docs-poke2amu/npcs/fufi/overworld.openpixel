@@ -1,0 +1,48 @@
+{
+  "cels" : [
+    {
+      "data" : "7ZbteoMgDIVJK6Cz3P\/tjnxAkUTzuL\/zbE+bl+ScMdStIdwWVIWLVaffCpiKA4osDjO+qtQP\/K66\/ff7TWn4TgvbtjESc9FRMS9MOGxQytl\/2g+w7zvklOu7DDDszEB9fgkGU0B1tPEEXdLuSuD3ZSHFmNqBcy2G0T\/nff3dXitYRW2+M87U\/iZq\/c4xtQsEsartl2rsz\/lzXveThefZuq7Uj2DxikR5mjGCSwnEXxcBZ8DO1362t3nc+6t+DfMzX+7nxYFr2w\/Tul7kT3420HzCBqkWeJ4Gd2mW8yH1\/Qzs5Sk\/nhakKjTACbdAg\/lARjyyl6f8P3iPLQveaz9nnDjQYopacozt5pzYy1Pz9UjTkvOSLhhvN5vpSU18C\/Pjd2QvT8\/XFdpdPmeRxSD1csJenjGPo1U5RZtTESWLOZAOPBbQ7OUpf614vn6bXMqHVIrFHMimYrCXp+bx+iHiVTVZ7DXAYnFgXi4Ge3nKDwXorxSAxCnufpMDPyIx57ZwZC9PzX+i6MPzMxcQFZPlxDG\/7efAXp6al93jS7C5y2L+fwXDAR7Zy9Pz+6FvMC2Mn19G9gK8PHNgHz8e3ebjguZ7\/jBu7i\/sDcBd\/6NHjx49+nf6BQ==",
+      "encoding" : "zlib-base64",
+      "frame" : 0,
+      "layer" : 0
+    }
+  ],
+  "format" : "openpixel",
+  "frames" : [
+    {
+      "duration" : 100
+    }
+  ],
+  "layers" : [
+    {
+      "locked" : false,
+      "name" : "Layer 1",
+      "visible" : true
+    }
+  ],
+  "name" : "fufi overworld",
+  "palette" : [
+    "transparent",
+    "#101018",
+    "#f8f8f8",
+    "#d0d0d8",
+    "#703820",
+    "#f8d0a8",
+    "#e0a880",
+    "#a87050",
+    "#a0a0a8",
+    "#787880",
+    "#505060",
+    "#303040",
+    "#b8a090",
+    "#907868",
+    "#f0c048",
+    "#c07830"
+  ],
+  "size" : [
+    144,
+    32,
+    1
+  ],
+  "version" : 1
+}
