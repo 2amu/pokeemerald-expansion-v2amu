@@ -578,8 +578,11 @@ const enum NationalDexOrder gPokedexOrder_Alphabetical[] =
     NATIONAL_DEX_METAPOD,
     NATIONAL_DEX_MEW,
     NATIONAL_DEX_MEWTWO,
+    NATIONAL_DEX_MICHI,
+    NATIONAL_DEX_MICHOJA,
     NATIONAL_DEX_MIENFOO,
     NATIONAL_DEX_MIENSHAO,
+    NATIONAL_DEX_MIFLOR,
     NATIONAL_DEX_MIGHTYENA,
     NATIONAL_DEX_MILCERY,
     NATIONAL_DEX_MILOTIC,
@@ -1233,6 +1236,7 @@ const enum NationalDexOrder gPokedexOrder_Weight[] =
     NATIONAL_DEX_PHIONE,
     NATIONAL_DEX_LITWICK,
     // 7.1 lbs / 3.2 kg
+    NATIONAL_DEX_MICHI,
     NATIONAL_DEX_WEEDLE,
     NATIONAL_DEX_TOGETIC,
     NATIONAL_DEX_BOUNSWEET,
@@ -1441,6 +1445,7 @@ const enum NationalDexOrder gPokedexOrder_Weight[] =
     // 16.3 lbs / 7.4 kg
     NATIONAL_DEX_FEEBAS,
     // 16.5 lbs / 7.5 kg
+    NATIONAL_DEX_MICHOJA,
     NATIONAL_DEX_CLEFAIRY,
     NATIONAL_DEX_ZUBAT,
     //NATIONAL_DEX_MEOWTH_GALARIAN,
@@ -1846,6 +1851,7 @@ const enum NationalDexOrder gPokedexOrder_Weight[] =
     // 52.5 lbs / 23.8 kg
     NATIONAL_DEX_LILEEP,
     // 52.9 lbs / 24.0 kg
+    NATIONAL_DEX_MIFLOR,
     NATIONAL_DEX_MANTIPUNCH,
     //NATIONAL_DEX_PONYTA_GALARIAN,
     NATIONAL_DEX_SLAKOTH,
@@ -3006,6 +3012,7 @@ const enum NationalDexOrder gPokedexOrder_Height[] =
     NATIONAL_DEX_SINISTCHA,
     NATIONAL_DEX_TERAPAGOS,//_NORMAL
     // 1'00" / 0.3m
+    NATIONAL_DEX_MICHI,
     NATIONAL_DEX_LANGOSTIN,
     NATIONAL_DEX_BOWIE,
     NATIONAL_DEX_CATERPIE,
@@ -3185,6 +3192,7 @@ const enum NationalDexOrder gPokedexOrder_Height[] =
     NATIONAL_DEX_CHI_YU,
     NATIONAL_DEX_DIPPLIN,
     // 1'08" / 0.5m
+    NATIONAL_DEX_MICHOJA,
     NATIONAL_DEX_SQUIRTLE,
     NATIONAL_DEX_NIDORAN_M,
     NATIONAL_DEX_JIGGLYPUFF,
@@ -3552,6 +3560,7 @@ const enum NationalDexOrder gPokedexOrder_Height[] =
     NATIONAL_DEX_SCOVILLAIN,
     NATIONAL_DEX_IRON_TREADS,
     // 3'03" / 1.0m
+    NATIONAL_DEX_MIFLOR,
     NATIONAL_DEX_IVYSAUR,
     NATIONAL_DEX_WARTORTLE,
     NATIONAL_DEX_BEEDRILL,

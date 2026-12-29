@@ -1,0 +1,57 @@
+{
+  "cels" : [
+    {
+      "data" : "7ZbdlpswDIQRxCYOGL\/\/21ajkQ0Ew9n2qhfr5pRN4BvJ+jPD8J8t8TX89SI3yWSffQ0\/WyD57\/SJR40nNX12MuJ4jXGe55TE6VAevDFECEZeUjwISFD80QM8LKLA7FtPCT+lCAHFg0jJTx6Az0VXECpFRRP+E8OL4vcOmGlZ1zXnIorHtpQnHrKkOx6W4SKeVynZYfxguPHxRkBoOJI3GS79q+EZv98J2P7JR15J\/5AfLnzcd098zdzecM8zf2okuu30xad0wzP+nj84kGoAZMcl3fEef8sfHhOLI3HltQJEyPcj4PFn4G0DUZgP8DKO+Mhggfnia6tqtfrOnS\/FvgTcHBfgfR6eB+flVatfclABw4u8l8\/ydvMXPoMPzk+SEcTK6wRAQEe1PyqfegGkgBj8mmQFWFTGLqxbFbDtd+MPi+C17V+YAiYgmRerO6TOtt\/PnwmIwcaDbLwmXvE11+j18g+BOrxcQDJlDng\/fBQQcevwogrQjXXV70+45atZVwFm0PZsuHDsCLt5+KZR80f3rV6s4kZYRh3JMNwlb7XKb7zJAX1\/3pa0gDRm1E7qZw+Vn+v+NZI5oF7eywIBjZ+lj7vvNp+g65p560AtBuW1YlUO4a+5uxkexwBSDf4v5j\/pp9wNNt6D7PFbxaOH\/RPpx563ijVgmKZdwTOwHxfCUTT0+IyOCzb6ZjvwkvdwKWe+i8P\/Pf5aPjyxxNvIH4kPPBR25\/XYHkcorAcBjV64nfx6e5qneXYedGoCzodYHvl9jSOP3WhbqLy2cXjkP00gEYc5NJHd1wDn8sR\/Pp9mXz1otcbOwUR85DF1FcHlRfgQbeKPvI7oAlwvFDgUi+P58fVJZ4zueEXQxU\/umnpUl5UY9yPSeYmRkbyW\/MpSb62GY6yZ56y5enK2Hw+8jdaSmUkT6m1FLH48u2oAndcGLo23magiF14B5W15+OPO54IpogL2BiidXEjk64a7jpeuxgv46oD4Lr55RaCQKh73+KM9qwP8pceDTbGJbNveLmgDc6D4KOvwcSOcaH775s0BU8BYufIKVPs0v21HngJ2ZTF2eR9bcuGZAyp0C0AMb9\/OPHMIASjwRWu48MfxYgJnvvoON64NINt5OkHgqGeFXV3v9Y9cEnISxLsPfe\/A3dXx8aZ3f9e\/rj8=",
+      "encoding" : "zlib-base64",
+      "frame" : 0,
+      "layer" : 0
+    },
+    {
+      "data" : "7ZbbepswEIS1YMkWRuj937Y7syuOgqa96kUVfyHB+mfPghD+sSW+wh8v40YZ+dlW+NkCaT+HT9prPKnp3pHE\/prS+\/3OWZyO9cEbImJgsktOOwGJij96gM0iCrw99JxxKycIKB5FannyAHypuqKYUlI045cQr4rfO0DTMs9zKVUUT+tS3vBYJN\/xsAwXsV+lZINxgzj5dCMgZjgZTxlb+teKF9y\/E2D8xie7Gv1DPlz4tEVv+FwsvHDPW\/3USHLb+cTnfMNb\/r1+cCC3BMiGS77jPf+sH7YJ82i48toBIsb3M+D5t8QzgCRWD\/AyDPhIYGJOfBtV7VaP3Pla+U\/El8MXeJ+H59F5ebXulxJVgHiVz3f6ftz8hS\/go\/OjFCSx8XoCIKGD2h+Uz70EmoAQfo0yA6wqw4v1rQqY\/32+sPd17F84BSggxS7sO5SOo9cvIAWEMHmQK6+FV3zm6Ht\/hp5AO7xcQIrJ7PF+\/viFiFuHF03A3Jhn\/f8JZ71W6ypgFWTMxMWPHbFxDicaPb93n\/3CjhtgGX208pf0aWjon5WnHNDP9GHRIsro2euVn51fWvyayRLRL5\/vFwKaP5aPO204wmkJpm41zwnUZlBeO1blkP5d9nI\/+7L5DzX4\/6X\/jX4sHvt\/3BTEs4f4V6Cb\/cD54wC9fSFFXoHD40LsNAoXvmDiYovgZSc4Vq0XvuN+QJZEpml97NKyj9G2K+X7w3PcpXAYrMzzUUDTF28fHuP4bukbBntsJp\/DdU9M9YGfGj9mwxND2PE6yfGWn6Zpta8eeKdgiNoWzXG5ewPhqakILi+DPVVr8+BQvOf1iK3A9WICp0obfsvrEMmMjKF7xZ+8csEf+MF4bdnZ+nQ\/KDzS2WW4Z70VjvzBfrrwGlczb8fNyRNh\/uzZ0xK4Va6Qt2JS6BIKHrfKc3n6t\/gxw3XleSyqyIm31wV3HS9NR75UHCQqwJdAOdcCOYNCbnhKe17ANwfEozjyYHNaRZZlVz\/BhDYH7M6ZT4vB2cwvB54hmAN+lF94BZp9M78sZ54OUAEnS48XX13eBHi1Zjzx+4R3eKuBKVwbQI7xUuBYYPAQgIK9ax2+PqaLAhe++Q435NK\/4XjjfNLbbDTXz9uv67IDb3\/m++\/huyW92f2\/\/nb9Ag==",
+      "encoding" : "zlib-base64",
+      "frame" : 1,
+      "layer" : 0
+    }
+  ],
+  "format" : "openpixel",
+  "frames" : [
+    {
+      "duration" : 100
+    },
+    {
+      "duration" : 100
+    }
+  ],
+  "layers" : [
+    {
+      "locked" : false,
+      "name" : "Layer 1",
+      "visible" : true
+    }
+  ],
+  "name" : "miflor front",
+  "palette" : [
+    "transparent",
+    "#181418",
+    "#f8f8f8",
+    "#f0dcc0",
+    "#d8b098",
+    "#286038",
+    "#a08470",
+    "#80685c",
+    "#c0c4d8",
+    "#504444",
+    "#c87860",
+    "#f8c828",
+    "#a8c840",
+    "#70b840",
+    "#e09880",
+    "#40983c"
+  ],
+  "size" : [
+    64,
+    64,
+    1
+  ],
+  "version" : 1
+}

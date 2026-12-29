@@ -2559,6 +2559,9 @@ gCryTable::
 	cry Cry_Mantipunch
 	cry Cry_Mantisuplex
 	cry Cry_Reypinpon
+	cry Cry_Michi
+	cry Cry_Michoja
+	cry Cry_Miflor
 .endif @ P_CRIES_ENABLED
 
 	.align 2
@@ -5122,4 +5125,7 @@ gCryTable_Reverse::
 	cry_reverse Cry_Mantipunch
 	cry_reverse Cry_Mantisuplex
 	cry_reverse Cry_Reypinpon
+	cry_reverse Cry_Michi
+	cry_reverse Cry_Michoja
+	cry_reverse Cry_Miflor
 .endif @ P_CRIES_ENABLED

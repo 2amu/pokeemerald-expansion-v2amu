@@ -116,7 +116,33 @@
 - [x] Clase «STREAMER» y las tres frases (Samu).
 - [x] Sombra de Reypinpon en combate, bajada a la altura de los pies.
 - [x] Sitio: puente de la Ruta 104 norte, con Reypinpon a nivel 8 (Samu); quitado de la Ruta 101.
+- [x] Fufi de prueba quitado de la Ruta 101; queda solo en la 104 (Samu, 2026-12-29).
 - [x] Descartado (Samu): añadir los personajes nuevos del mapa al cargar una partida guardada en ese mismo mapa. Salen al cambiar de mapa.
 - [x] Sombra en combate de Pirolamar, Pancho, Chiwawú, Mantipunch y Mantisuplex, bajada a los pies y ajustada de ancho.
+
+## Sesión 2026-12-27: Michi y Michoja (inicial, en el hueco de Treecko)
+> Rama `feat/figaro-family`. Fichas en `docs-poke2amu/fakemon/michi/` y `docs-poke2amu/fakemon/michoja/`.
+- [x] Frontal de Michi (fase 1, Normal) → borrador 4, aprobado por Samu.
+- [x] Frontal de Michoja (fase 2, Normal/Planta) → borrador 6, aprobado por Samu.
+- [x] Espalda de Michi → borrador 3, en diagonal (aprobada por Samu).
+- [x] Segundo fotograma de Michi → parpadeo y cola (aprobado por Samu).
+- [x] Huella y shiny (naranja atigrado) de Michi → aprobados por Samu.
+- [x] Icono de Michi → aprobado por Samu; usa un color nuevo en la paleta 5 de iconos.
+- [x] Seguidor de Michi → aprobado por Samu.
+- [x] Espalda de Michoja → borrador 9, en diagonal (aprobada por Samu).
+- [x] Segundo fotograma de Michoja → parpadeo y cola (aprobado por Samu).
+- [x] Icono, huella y shiny (naranja atigrado) de Michoja → aprobados por Samu.
+- [x] Seguidor de Michoja → borrador 2, aprobado por Samu.
+- [x] Frontal de Miflor (fase 3, Planta, nivel 36) → borrador 5, aprobado el 2026-12-28.
+- [x] Espalda de Miflor → borrador 7 (medio perfil, según `concept_espalda.png`), aprobado el 2026-12-28.
+- [x] Rehacer la espalda de Michoja con la postura de la de Miflor → borrador 3, aprobado el 2026-12-28.
+- [x] Segundo fotograma de Miflor (abre la boca) → aprobado el 2026-12-28.
+- [x] Icono, huella y shiny de Miflor → aprobados el 2026-12-28.
+- [x] Seguidor de Miflor → listo con los ajustes de Samu (más alto, cola unida y algo más corta).
+- [x] Nombres nuevos (antes Figarito, Fígaro y Figarflor), estadísticas, habilidades, movimientos y MT → en las fichas (Samu, 2026-12-29).
+- [x] Grito (opción A, de momento) y textos de la Pokédex.
+- [x] Integración: cambio de inicial y color 8 de la paleta 5 de iconos → compila y comprobado en emulador (2026-12-29).
+- [x] Seguidores de los tres ajustados: ya no los tapa el jugador de lado, pisan a su altura y Miflor mide 1 px menos → aprobado por Samu (2026-12-29).
+- [ ] Probar la línea en mGBA (Samu).
 
 ## Aparcado

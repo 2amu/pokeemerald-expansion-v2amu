@@ -8780,6 +8780,24 @@ Cry_Reypinpon::
 .if TESTING == FALSE
 	.incbin "sound/direct_sound_samples/cries/reypinpon.bin"
 .endif
+
+	.align 2
+Cry_Michi::
+.if TESTING == FALSE
+	.incbin "sound/direct_sound_samples/cries/michi.bin"
+.endif
+
+	.align 2
+Cry_Michoja::
+.if TESTING == FALSE
+	.incbin "sound/direct_sound_samples/cries/michoja.bin"
+.endif
+
+	.align 2
+Cry_Miflor::
+.if TESTING == FALSE
+	.incbin "sound/direct_sound_samples/cries/miflor.bin"
+.endif
 .endif @ P_CRIES_ENABLED
 
 .if TESTING == TRUE

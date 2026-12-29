@@ -57,6 +57,7 @@
 - **Acordado 2026-12-23:** Bowie es inicial, en el hueco de Mudkip (el rival actúa como si hubieras elegido Mudkip).
 - **Acordado 2026-12-26:** Piloswine se llama **Cmamo** y Mamoswine **Cmamut** (mismos gráficos y datos). Cmamo sale en la sala de hielo de la Cueva Cardumen (20 %, niveles 30 y 32) y evoluciona al nivel 40. Swinub no cambia y solo se consigue criando. También sale en la sala de entrada y en la interior (10 %, nivel 30). Los dos están en la Pokédex de Hoenn.
 - [Reypinpon](docs-poke2amu/fakemon/reypinpon/ficha.md) (sin evolución): tipo Roca, 460 de total, en el Desfiladero (15 %, niveles 20 y 22). Integrado y probado por Samu; ya está en `poke2amu` (2026-12-27).
+- **Decidido 2026-12-27:** [Michi](docs-poke2amu/fakemon/michi/ficha.md), gato atigrado de tipo Normal, será inicial en el hueco de Treecko. Evoluciona al 18 a [Michoja](docs-poke2amu/fakemon/michoja/ficha.md) (Normal/Planta) y Michoja, al 36, a [Miflor](docs-poke2amu/fakemon/miflor/ficha.md) (Planta). Hasta el 2026-12-29 se llamaban Figarito, Fígaro y Figarflor. Totales: 295, 400 y 530. Los tres integrados (2026-12-29), con Michi ya en la bolsa del profesor; falta que Samu los pruebe en mGBA.
 
 ### NPC propios
 - [Fufi](docs-poke2amu/npcs/fufi/ficha.md): entrenador que te para y te obliga a combatir. Sprites aprobados (2026-12-27). Está en el puente de la Ruta 104 norte, antes del primer gimnasio, con un solo Reypinpon a nivel 8; clase «STREAMER» y frases de Samu.

@@ -585,3 +585,212 @@
         .levelUpLearnset = sReypinponLevelUpLearnset,
         .teachableLearnset = sReypinponTeachableLearnset,
     },
+
+    // Primera de tres fases. Inicial, en el hueco de Treecko.
+    [SPECIES_MICHI] =
+    {
+        .baseHP        = 40,
+        .baseAttack    = 55,
+        .baseDefense   = 35,
+        .baseSpeed     = 70,
+        .baseSpAttack  = 50,
+        .baseSpDefense = 45,
+        .types = MON_TYPES(TYPE_NORMAL),
+        .catchRate = 190,
+        .expYield = 59,
+        .evYield_Speed = 1,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 15,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD, EGG_GROUP_GRASS),
+        .abilities = { ABILITY_OVERGROW, ABILITY_NONE, ABILITY_SHARPNESS },
+        .bodyColor = BODY_COLOR_BROWN,
+        .speciesName = _("Michi"),
+        .cryId = CRY_MICHI,
+        .natDexNum = NATIONAL_DEX_MICHI,
+        .categoryName = _("Minino"),
+        .height = 3,
+        .weight = 32,
+        .description = COMPOUND_STRING(
+            "Pasa el día al sol, sentado y con la\n"
+            "cola en alto. Si nadie le hace caso,\n"
+            "tira al suelo lo primero que pilla."),
+        .pokemonScale = 530,
+        .pokemonOffset = 13,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Michi,
+        .frontPicSize = MON_COORDS_SIZE(40, 48),
+        .frontPicYOffset = 7,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 12),
+            ANIMCMD_FRAME(0, 18),
+            ANIMCMD_FRAME(1, 12),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_V_STRETCH,
+        .backPic = gMonBackPic_Michi,
+        .backPicSize = MON_COORDS_SIZE(48, 56),
+        .backPicYOffset = 5,
+        .backAnimId = BACK_ANIM_CONCAVE_ARC_SMALL,
+        .palette = gMonPalette_Michi,
+        .shinyPalette = gMonShinyPalette_Michi,
+        .iconSprite = gMonIcon_Michi,
+        .iconPalIndex = 5,
+        SHADOW(-1, 6, SHADOW_SIZE_S)
+        FOOTPRINT(Michi)
+        OVERWORLD(
+            sPicTable_Michi,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Michi,
+            gShinyOverworldPalette_Michi
+        )
+        .levelUpLearnset = sMichiLevelUpLearnset,
+        .teachableLearnset = sMichiTeachableLearnset,
+        .evolutions = EVOLUTION({EVO_LEVEL, 18, SPECIES_MICHOJA}),
+    },
+
+    // Segunda de tres fases.
+    [SPECIES_MICHOJA] =
+    {
+        .baseHP        = 55,
+        .baseAttack    = 80,
+        .baseDefense   = 50,
+        .baseSpeed     = 90,
+        .baseSpAttack  = 65,
+        .baseSpDefense = 60,
+        .types = MON_TYPES(TYPE_NORMAL, TYPE_GRASS),
+        .catchRate = 120,
+        .expYield = 140,
+        .evYield_Speed = 2,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 15,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD, EGG_GROUP_GRASS),
+        .abilities = { ABILITY_OVERGROW, ABILITY_NONE, ABILITY_SHARPNESS },
+        .bodyColor = BODY_COLOR_BROWN,
+        .speciesName = _("Michoja"),
+        .cryId = CRY_MICHOJA,
+        .natDexNum = NATIONAL_DEX_MICHOJA,
+        .categoryName = _("Margarita"),
+        .height = 5,
+        .weight = 75,
+        .description = COMPOUND_STRING(
+            "Se durmió en un prado y despertó con\n"
+            "una margarita entre las orejas. No se la\n"
+            "quita ni para dormir, y se enfada si\n"
+            "alguien la toca."),
+        .pokemonScale = 432,
+        .pokemonOffset = 13,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Michoja,
+        .frontPicSize = MON_COORDS_SIZE(48, 56),
+        .frontPicYOffset = 6,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 10),
+            ANIMCMD_FRAME(1, 12),
+            ANIMCMD_FRAME(0, 18),
+            ANIMCMD_FRAME(1, 12),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_V_STRETCH,
+        .backPic = gMonBackPic_Michoja,
+        .backPicSize = MON_COORDS_SIZE(48, 56),
+        .backPicYOffset = 5,
+        .backAnimId = BACK_ANIM_CONCAVE_ARC_SMALL,
+        .palette = gMonPalette_Michoja,
+        .shinyPalette = gMonShinyPalette_Michoja,
+        .iconSprite = gMonIcon_Michoja,
+        .iconPalIndex = 5,
+        SHADOW(-4, 7, SHADOW_SIZE_M)
+        FOOTPRINT(Michoja)
+        OVERWORLD(
+            sPicTable_Michoja,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Michoja,
+            gShinyOverworldPalette_Michoja
+        )
+        .levelUpLearnset = sMichojaLevelUpLearnset,
+        .teachableLearnset = sMichojaTeachableLearnset,
+        .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_MIFLOR}),
+    },
+
+    // Tercera de tres fases.
+    [SPECIES_MIFLOR] =
+    {
+        .baseHP        = 70,
+        .baseAttack    = 115,
+        .baseDefense   = 65,
+        .baseSpeed     = 120,
+        .baseSpAttack  = 80,
+        .baseSpDefense = 80,
+        .types = MON_TYPES(TYPE_GRASS),
+        .catchRate = 45,
+        .expYield = 239,
+        .evYield_Attack = 1,
+        .evYield_Speed = 2,
+        .genderRatio = PERCENT_FEMALE(50),
+        .eggCycles = 15,
+        .friendship = STANDARD_FRIENDSHIP,
+        .growthRate = GROWTH_MEDIUM_FAST,
+        .eggGroups = MON_EGG_GROUPS(EGG_GROUP_FIELD, EGG_GROUP_GRASS),
+        .abilities = { ABILITY_OVERGROW, ABILITY_NONE, ABILITY_SHARPNESS },
+        .bodyColor = BODY_COLOR_GREEN,
+        .speciesName = _("Miflor"),
+        .cryId = CRY_MIFLOR,
+        .natDexNum = NATIONAL_DEX_MIFLOR,
+        .categoryName = _("Gato Jardín"),
+        .height = 10,
+        .weight = 240,
+        .description = COMPOUND_STRING(
+            "Donde se echa la siesta nacen flores.\n"
+            "Las hojas de su capa cortan tan rápido\n"
+            "que el rival solo ve caer un pétalo al\n"
+            "suelo."),
+        .pokemonScale = 305,
+        .pokemonOffset = 7,
+        .trainerScale = 256,
+        .trainerOffset = 0,
+        .frontPic = gMonFrontPic_Miflor,
+        .frontPicSize = MON_COORDS_SIZE(64, 64),
+        .frontPicYOffset = 2,
+        .frontAnimFrames = ANIM_FRAMES(
+            ANIMCMD_FRAME(0, 6),
+            ANIMCMD_FRAME(1, 28),
+            ANIMCMD_FRAME(0, 12),
+            ANIMCMD_FRAME(1, 18),
+            ANIMCMD_FRAME(0, 10),
+        ),
+        .frontAnimId = ANIM_V_STRETCH,
+        .backPic = gMonBackPic_Miflor,
+        .backPicSize = MON_COORDS_SIZE(56, 64),
+        .backPicYOffset = 2,
+        .backAnimId = BACK_ANIM_CONCAVE_ARC_SMALL,
+        .palette = gMonPalette_Miflor,
+        .shinyPalette = gMonShinyPalette_Miflor,
+        .iconSprite = gMonIcon_Miflor,
+        .iconPalIndex = 5,
+        SHADOW(-1, 11, SHADOW_SIZE_L)
+        FOOTPRINT(Miflor)
+        OVERWORLD(
+            sPicTable_Miflor,
+            SIZE_32x32,
+            SHADOW_SIZE_M,
+            TRACKS_FOOT,
+            sAnimTable_Following,
+            gOverworldPalette_Miflor,
+            gShinyOverworldPalette_Miflor
+        )
+        .levelUpLearnset = sMiflorLevelUpLearnset,
+        .teachableLearnset = sMiflorTeachableLearnset,
+    },

@@ -1,0 +1,48 @@
+{
+  "cels" : [
+    {
+      "data" : "7ZZbbsMgEEW5gMahSuP977bMCzuJC8ZS\/nKbppXFmTfgEL76gHCkcFpYmpBTWtJy2oYswlKoEJX663z9qp8hD5SCirPMQGLp94hnugpUUYHZhMSdhR7hvNx4QamoEYDy0HmAQsy77yKRMM9WQh8vjS+Wv9s4w8OISoMjJy0gP8sneLhLrpbnbzEwz2GFHq+l40XOmxGixH3p+4enzv+rMWsAu6dh\/DBnugYWunznJHw3fo\/YlkAroclXnDT\/\/w1o7zZeo7Gx4efaxfA\/b4MWGi8pbM2gIb\/vkHWDduo28I0\/oHsNOOAN2+guL9tkt6LtJdqpy9Mr\/1qBbv6+BtAjDE\/Oi54EQ167LJXAi28ZqNA3UHxomd+DqtTlS8tXO+EzpCZJBjl0DLzxzw9ocAK286NNms80WQCDExQ73nYxPWl0AsM3YetzG6JyAg8hvF1yVgPWCfxAPAZ6j+bh7XMgmSLj2cCcBZ\/B0vo3lwLaONY\/McZ85gLftN1CPoBLmuOp0SWK\/zTrn7bpl5eAnxmejJfhw1p\/8izfssf9zp\/J+mvsXEeG432y\/62Amj7yDC9n4M5AFc1kv\/7Ka5Dzj92+PCOsK5ZG0+Mxh0v8C\/klXvn57Se8Gah8mJWSepJf5u0N4CqPNcbLfH1v+l1vNw7gAs4dWFf2L4GEeSHGW8Ulk0s8Ki99xxU8SArhqw\/qDw==",
+      "encoding" : "zlib-base64",
+      "frame" : 0,
+      "layer" : 0
+    }
+  ],
+  "format" : "openpixel",
+  "frames" : [
+    {
+      "duration" : 100
+    }
+  ],
+  "layers" : [
+    {
+      "locked" : false,
+      "name" : "Layer 1",
+      "visible" : true
+    }
+  ],
+  "name" : "michoja back",
+  "palette" : [
+    "transparent",
+    "#181418",
+    "#f8f8f8",
+    "#f0dcc0",
+    "#d8b098",
+    "#b8a090",
+    "#a08470",
+    "#80685c",
+    "#c0c4d8",
+    "#504444",
+    "#c87860",
+    "#f8c828",
+    "#a8c840",
+    "#688028",
+    "#e09880",
+    "#40983c"
+  ],
+  "size" : [
+    64,
+    64,
+    1
+  ],
+  "version" : 1
+}

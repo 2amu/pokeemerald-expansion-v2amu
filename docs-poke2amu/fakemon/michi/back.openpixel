@@ -1,0 +1,48 @@
+{
+  "cels" : [
+    {
+      "data" : "7ZbRbsMwCEVNm9pi2vr\/nzvA2MZRZ0w27alXTZdoPZhcCE5Kb\/2ZwFFyYMRSCtCRrY57ud8L0DcscUTm4UQzzwI+0s94LsznDGe8BnBxkgSA\/FKwxitFPJ1xFkaaFn2Sg9NPgDOpxKD5gtzxea5Qv5Mm\/ddy\/ba8ObewyxfsfHphIPuy5DVVaBdnmsuCu\/zkXzNw7Z\/lNQBamtP38zcG4FBPZNl++kPj4BlHr31FAOlVCTiQ378SINV08kzj6v5tgFEDS2Ne86OF9bIXsZuwnB6pD692ZWpQI3t8micc2LUZd\/mTpiIghnnqqkETH8X7g1RNiPP9sWA94rjhy3FcWJ53kqbD237OgmmQHrIHBCJY8yRA3YTSpvpEyPok3G60B5btAGMEyB+mIwmA7Rw50QgfewFM73YDAI593s6PGgC+OMBu\/i3tFob65xPAmSFDUvu6drsH+LxBjtiv1rcv\/wXIit9iZOPQg19qIo+AvMUQWD+ksn3vIu0f4dXCCK\/1n\/j48hP\/\/B3\/vMJL1fIV\/qF4arFCeOMrA1f4Rx6OQ84x+2uAQUCYT3OzR4fvW2\/9j74B",
+      "encoding" : "zlib-base64",
+      "frame" : 0,
+      "layer" : 0
+    }
+  ],
+  "format" : "openpixel",
+  "frames" : [
+    {
+      "duration" : 100
+    }
+  ],
+  "layers" : [
+    {
+      "locked" : false,
+      "name" : "Layer 1",
+      "visible" : true
+    }
+  ],
+  "name" : "michi back",
+  "palette" : [
+    "transparent",
+    "#181418",
+    "#f8f8f8",
+    "#f0dcc0",
+    "#d8b098",
+    "#b8a090",
+    "#a08470",
+    "#80685c",
+    "#685858",
+    "#504444",
+    "#c87860",
+    "#904840",
+    "#a8c840",
+    "#688028",
+    "#e09880",
+    "#383034"
+  ],
+  "size" : [
+    64,
+    64,
+    1
+  ],
+  "version" : 1
+}
