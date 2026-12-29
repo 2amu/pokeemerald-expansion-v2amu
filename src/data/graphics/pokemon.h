@@ -27799,6 +27799,48 @@ const u32 gObjectEventPic_Substitute[] = INCGFX_COMP("graphics/pokemon/question_
 #endif
 #endif //P_FOOTPRINTS
 
+    const u32 gMonFrontPic_Michi[] = INCGFX_U32("graphics/pokemon/michi/anim_front.png", ".4bpp.smol");
+    const u16 gMonPalette_Michi[] = INCGFX_U16("graphics/pokemon/michi/normal.pal", ".gbapal");
+    const u32 gMonBackPic_Michi[] = INCGFX_U32("graphics/pokemon/michi/back.png", ".4bpp.smol");
+    const u16 gMonShinyPalette_Michi[] = INCGFX_U16("graphics/pokemon/michi/shiny.pal", ".gbapal");
+    const u8 gMonIcon_Michi[] = INCGFX_U8("graphics/pokemon/michi/icon.png", ".4bpp.rlfast");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Michi[] = INCGFX_U8("graphics/pokemon/michi/footprint.png", ".1bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Michi[] = INCGFX_COMP("graphics/pokemon/michi/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+    const u16 gOverworldPalette_Michi[] = INCGFX_U16("graphics/pokemon/michi/overworld_normal.pal", ".gbapal");
+    const u16 gShinyOverworldPalette_Michi[] = INCGFX_U16("graphics/pokemon/michi/overworld_shiny.pal", ".gbapal");
+#endif
+#endif //P_FOOTPRINTS
+
+    const u32 gMonFrontPic_Michoja[] = INCGFX_U32("graphics/pokemon/michoja/anim_front.png", ".4bpp.smol");
+    const u16 gMonPalette_Michoja[] = INCGFX_U16("graphics/pokemon/michoja/normal.pal", ".gbapal");
+    const u32 gMonBackPic_Michoja[] = INCGFX_U32("graphics/pokemon/michoja/back.png", ".4bpp.smol");
+    const u16 gMonShinyPalette_Michoja[] = INCGFX_U16("graphics/pokemon/michoja/shiny.pal", ".gbapal");
+    const u8 gMonIcon_Michoja[] = INCGFX_U8("graphics/pokemon/michoja/icon.png", ".4bpp.rlfast");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Michoja[] = INCGFX_U8("graphics/pokemon/michoja/footprint.png", ".1bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Michoja[] = INCGFX_COMP("graphics/pokemon/michoja/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+    const u16 gOverworldPalette_Michoja[] = INCGFX_U16("graphics/pokemon/michoja/overworld_normal.pal", ".gbapal");
+    const u16 gShinyOverworldPalette_Michoja[] = INCGFX_U16("graphics/pokemon/michoja/overworld_shiny.pal", ".gbapal");
+#endif
+#endif //P_FOOTPRINTS
+
+    const u32 gMonFrontPic_Miflor[] = INCGFX_U32("graphics/pokemon/miflor/anim_front.png", ".4bpp.smol");
+    const u16 gMonPalette_Miflor[] = INCGFX_U16("graphics/pokemon/miflor/normal.pal", ".gbapal");
+    const u32 gMonBackPic_Miflor[] = INCGFX_U32("graphics/pokemon/miflor/back.png", ".4bpp.smol");
+    const u16 gMonShinyPalette_Miflor[] = INCGFX_U16("graphics/pokemon/miflor/shiny.pal", ".gbapal");
+    const u8 gMonIcon_Miflor[] = INCGFX_U8("graphics/pokemon/miflor/icon.png", ".4bpp.rlfast");
+#if P_FOOTPRINTS
+    const u8 gMonFootprint_Miflor[] = INCGFX_U8("graphics/pokemon/miflor/footprint.png", ".1bpp");
+#if OW_POKEMON_OBJECT_EVENTS
+    const u32 gObjectEventPic_Miflor[] = INCGFX_COMP("graphics/pokemon/miflor/overworld.png", ".4bpp", "-mwidth 4 -mheight 4");
+    const u16 gOverworldPalette_Miflor[] = INCGFX_U16("graphics/pokemon/miflor/overworld_normal.pal", ".gbapal");
+    const u16 gShinyOverworldPalette_Miflor[] = INCGFX_U16("graphics/pokemon/miflor/overworld_shiny.pal", ".gbapal");
+#endif
+#endif //P_FOOTPRINTS
+
     const u32 gMonFrontPic_Egg[] = INCGFX_U32("graphics/pokemon/egg/anim_front.png", ".4bpp.smol");
     const u16 gMonPalette_Egg[] = INCGFX_U16("graphics/pokemon/egg/normal.pal", ".gbapal");
     const u8 gMonIcon_Egg[] = INCGFX_U8("graphics/pokemon/egg/icon.png", ".4bpp.rlfast");

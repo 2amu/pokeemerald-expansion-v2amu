@@ -2562,6 +2562,9 @@ enum PokemonCry
     CRY_MANTIPUNCH,
     CRY_MANTISUPLEX,
     CRY_REYPINPON,
+    CRY_MICHI,
+    CRY_MICHOJA,
+    CRY_MIFLOR,
     CRY_COUNT,
 };
 
